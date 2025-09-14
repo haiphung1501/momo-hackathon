@@ -1,0 +1,57 @@
+--------- beginning of main
+09-14 22:30:22.814  3357  3357 W Thread-44: type=1400 audit(0.0:83640): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:30:23.232   320 23168 W resolv  : SSL_connect write error 0, mark 0xf0064: Try again
+09-14 22:30:23.826  3357  3357 W Thread-44: type=1400 audit(0.0:83641): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:30:24.852 25609 25611 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:30:24.866  3357  3357 W Thread-44: type=1400 audit(0.0:83642): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:30:24.885 25614 25616 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:30:24.928 25619 25621 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:30:25.023 25630 25632 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+--------- beginning of kernel
+09-14 22:30:25.146 25646 25649 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:30:25.278 25661 25663 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:30:25.422 25671 25671 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+09-14 22:30:25.423 25671 25671 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+09-14 22:30:25.423 25671 25671 I AndroidRuntime: Using default boot image
+09-14 22:30:25.423 25671 25671 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+09-14 22:30:25.423 25671 25671 I AndroidRuntime: Leaving lock profiling enabled
+09-14 22:30:25.423 25671 25671 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+09-14 22:30:25.425 25671 25671 I app_process: Core platform API reporting enabled, enforcing=false
+09-14 22:30:25.418 25671 25671 W app_process: type=1400 audit(0.0:83643): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+09-14 22:30:25.476 25671 25671 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+09-14 22:30:25.477 25671 25671 I app_process: The ClassLoaderContext is a special shared library.
+09-14 22:30:25.487 25671 25671 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+09-14 22:30:25.506   594  1015 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:30:25.506   594  1015 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:30:25.643   594  1390 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:30:25.906  3357  3357 W Thread-44: type=1400 audit(0.0:83647): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:30:25.983 25688 25688 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+09-14 22:30:25.983 25688 25688 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+09-14 22:30:25.983 25688 25688 I AndroidRuntime: Using default boot image
+09-14 22:30:25.978 25688 25688 W app_process: type=1400 audit(0.0:83648): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+09-14 22:30:25.960     0     0 W audit   : audit_lost=67588 audit_rate_limit=5 audit_backlog_limit=64
+09-14 22:30:25.964     0     0 E audit   : rate limit exceeded
+09-14 22:30:25.978 25688 25688 W app_process: type=1400 audit(0.0:83649): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+09-14 22:30:25.990 25688 25688 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+09-14 22:30:25.990 25688 25688 I AndroidRuntime: Leaving lock profiling enabled
+09-14 22:30:25.991 25688 25688 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+09-14 22:30:25.992 25688 25688 I app_process: Core platform API reporting enabled, enforcing=false
+09-14 22:30:26.029 25688 25688 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+09-14 22:30:26.030 25688 25688 I app_process: The ClassLoaderContext is a special shared library.
+09-14 22:30:26.041 25688 25688 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+--------- beginning of system
+09-14 22:30:26.096 23200 25703 W System.err: java.net.SocketException: Broken pipe
+09-14 22:30:26.096 23200 25703 W System.err: 	at java.net.SocketOutputStream.socketWrite0(Native Method)
+09-14 22:30:26.096 23200 25703 W System.err: 	at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:117)
+09-14 22:30:26.096 23200 25703 W System.err: 	at java.net.SocketOutputStream.write(SocketOutputStream.java:149)
+09-14 22:30:26.096 23200 25703 W System.err: 	at io.github.privacystreams.utils.PSDebugSocketServer$SocketSendThread.run(PSDebugSocketServer.java:119)
+09-14 22:30:26.910  3357  3357 W Thread-44: type=1400 audit(0.0:83652): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:30:28.428   594  1015 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.simplemobiletools.notes.pro/.activities.SplashActivity.Orange} from uid 2000
+09-14 22:30:27.954  3357  3357 W Thread-44: type=1400 audit(0.0:83653): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:30:28.433   434   434 I perfetto: ing_service_impl.cc:758 Configured tracing session 11, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+09-14 22:30:28.434   432   432 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=11)
+09-14 22:30:28.439   594  1018 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (4324577)
+09-14 22:30:28.440   594  1018 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+09-14 22:30:28.440   594  1018 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+09-14 22:30:28.440   594  1018 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+09-14 22:30:28.440   594  1018 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.

@@ -1,0 +1,103 @@
+add device 1: /dev/input/event2
+  name:     "virtio_input_multi_touch_1"
+add device 2: /dev/input/event10
+  name:     "virtio_input_multi_touch_9"
+add device 3: /dev/input/event8
+  name:     "virtio_input_multi_touch_7"
+add device 4: /dev/input/event3
+  name:     "virtio_input_multi_touch_2"
+add device 5: /dev/input/event5
+  name:     "virtio_input_multi_touch_4"
+add device 6: /dev/input/event12
+  name:     "virtio_input_multi_touch_11"
+add device 7: /dev/input/event6
+  name:     "virtio_input_multi_touch_5"
+add device 8: /dev/input/event0
+  name:     "Power Button"
+add device 9: /dev/input/event11
+  name:     "virtio_input_multi_touch_10"
+add device 10: /dev/input/event4
+  name:     "virtio_input_multi_touch_3"
+add device 11: /dev/input/event9
+  name:     "virtio_input_multi_touch_8"
+add device 12: /dev/input/event13
+  name:     "qwerty2"
+add device 13: /dev/input/event7
+  name:     "virtio_input_multi_touch_6"
+add device 14: /dev/input/event1
+  name:     "AT Translated Set 2 keyboard"
+[    4070.151809] /dev/input/event2: EV_ABS       ABS_MT_TRACKING_ID   00000000            
+[    4070.151809] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006fc2            
+[    4070.151809] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    00004ac7            
+[    4070.151809] /dev/input/event2: EV_ABS       ABS_MT_PRESSURE      00000400            
+[    4070.151809] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.152945] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006f49            
+[    4070.152945] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    00004a6f            
+[    4070.152945] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.154358] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    00004a42            
+[    4070.154358] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.155099] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006e93            
+[    4070.155099] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    00004a07            
+[    4070.155099] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.155779] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    000049af            
+[    4070.155779] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.156522] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    00004947            
+[    4070.156522] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.156712] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006dbe            
+[    4070.156712] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    0000492a            
+[    4070.156712] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.158527] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006d81            
+[    4070.158527] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    000048ef            
+[    4070.158527] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.159587] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006d08            
+[    4070.159587] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    00004887            
+[    4070.159587] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.160565] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    0000482f            
+[    4070.160565] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.161460] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006c34            
+[    4070.161460] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    00004811            
+[    4070.161460] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.162556] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006b7e            
+[    4070.162556] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    000047d6            
+[    4070.162556] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.164479] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006b41            
+[    4070.164479] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    00004716            
+[    4070.164479] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.165611] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    000046f9            
+[    4070.165611] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.166674] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006ac8            
+[    4070.166674] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    000046af            
+[    4070.166674] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.167566] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    000069f3            
+[    4070.167566] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    000045ef            
+[    4070.167566] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.169921] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    0000693d            
+[    4070.169921] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    000045d2            
+[    4070.169921] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.170958] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    00004597            
+[    4070.170958] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.173647] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006901            
+[    4070.173647] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    0000453e            
+[    4070.173647] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.175607] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    000044d7            
+[    4070.175607] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.176638] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    000067b3            
+[    4070.176638] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    00004417            
+[    4070.176638] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.178323] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    000066de            
+[    4070.178323] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    000043be            
+[    4070.178323] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.179812] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006628            
+[    4070.179812] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    000042ff            
+[    4070.179812] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.181603] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006572            
+[    4070.181603] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    0000423f            
+[    4070.181603] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.183239] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006461            
+[    4070.183239] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    0000417f            
+[    4070.183239] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.184333] /dev/input/event2: EV_ABS       ABS_MT_POSITION_X    00006314            
+[    4070.184333] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    000040bf            
+[    4070.184333] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            
+[    4070.186686] /dev/input/event2: EV_ABS       ABS_MT_POSITION_Y    00004066            
+[    4070.186686] /dev/input/event2: EV_SYN       SYN_REPORT           00000000            

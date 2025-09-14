@@ -1,0 +1,61 @@
+{
+  "agent_output_dir": "D:\\Code\\Work\\KhoaLuan\\droidagent\\evaluation_v3\\note_multimodal\\task_3",
+  "app_name": "Notes",
+  "package_name": "com.simplemobiletools.notes.pro",
+  "app_activities": [
+    "Main",
+    "ManageBlockedNumbers",
+    "About",
+    "WidgetConfigure",
+    "Customization",
+    "Settings",
+    "Contributors",
+    "FAQ",
+    "License",
+    "Splash"
+  ],
+  "llm_provider": "gemini",
+  "actor_model": "gemini-2.0-flash-lite",
+  "observer_model": "gemini-2.0-flash-lite",
+  "planner_model": "gemini-2.0-flash-lite",
+  "reflector_model": "gemini-2.0-flash-lite",
+  "verifier_model": "gemini-2.0-flash-lite",
+  "activity_name_map": {
+    "Orange": "com.simplemobiletools.notes.pro.activities.SplashActivity.Orange",
+    "Main": "com.simplemobiletools.notes.pro.activities.MainActivity",
+    "ManageBlockedNumbers": "com.simplemobiletools.commons.activities.ManageBlockedNumbersActivity",
+    "About": "com.simplemobiletools.commons.activities.AboutActivity",
+    "WidgetConfigure": "com.simplemobiletools.notes.pro.activities.WidgetConfigureActivity",
+    "Customization": "com.simplemobiletools.commons.activities.CustomizationActivity",
+    "Settings": "com.simplemobiletools.notes.pro.activities.SettingsActivity",
+    "Contributors": "com.simplemobiletools.commons.activities.ContributorsActivity",
+    "FAQ": "com.simplemobiletools.commons.activities.FAQActivity",
+    "License": "com.simplemobiletools.commons.activities.LicenseActivity",
+    "Splash": "com.simplemobiletools.notes.pro.activities.SplashActivity"
+  },
+  "persona": {
+    "name": "Jade Green",
+    "ultimate_goal": "Delete the note 'Diary'",
+    "initial_knowledge": [
+      "Jade Green started the Notes app"
+    ],
+    "profile": "(The username and password is what Jade Green generally uses for their accounts.)\n- name: Jade Green\n- phone: 081-827-7650\n- email: anony1017mous@gmail.com\n- username: tester.green\n- password: green1029*\n- date_of_birth: 1997-10-29\n- age: 25\n- self_introduction: I am a 25-year-old graduate student studying computer science.\n- train: 3\n- phase: training_phase\n- evaluate: None\n- ultimate_goal: Delete the note 'Diary'\n- initial_knowledge: ['Jade Green started the Notes app']",
+    "profile_dict": {
+      "name": "Jade Green",
+      "phone": "081-827-7650",
+      "email": "anony1017mous@gmail.com",
+      "username": "tester.green",
+      "password": "green1029*",
+      "date_of_birth": "1997-10-29",
+      "age": "25",
+      "self_introduction": "I am a 25-year-old graduate student studying computer science.",
+      "train": 3,
+      "phase": "training_phase",
+      "evaluate": null,
+      "ultimate_goal": "Delete the note 'Diary'",
+      "initial_knowledge": [
+        "Jade Green started the Notes app"
+      ]
+    }
+  }
+}

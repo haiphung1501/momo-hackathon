@@ -1,0 +1,58 @@
+--------- beginning of main
+09-14 22:36:34.562  3357  3357 I chatty  : uid=10130(vn.momo.platform.test) expire 1 line
+09-14 22:36:35.582  3357  3357 W Thread-44: type=1400 audit(0.0:84057): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:36:36.597 26636 26638 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:36:36.614  3357  3357 W Thread-44: type=1400 audit(0.0:84058): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:36:36.625 26641 26643 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:36:36.653 26646 26648 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:36:36.736 26657 26659 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+--------- beginning of kernel
+09-14 22:36:36.850 26673 26676 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:36:36.995 26688 26690 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:36:37.121 26698 26698 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+09-14 22:36:37.121 26698 26698 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+09-14 22:36:37.121 26698 26698 I AndroidRuntime: Using default boot image
+09-14 22:36:37.121 26698 26698 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+09-14 22:36:37.121 26698 26698 I AndroidRuntime: Leaving lock profiling enabled
+09-14 22:36:37.122 26698 26698 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+09-14 22:36:37.123 26698 26698 I app_process: Core platform API reporting enabled, enforcing=false
+09-14 22:36:37.118 26698 26698 W app_process: type=1400 audit(0.0:84059): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+09-14 22:36:37.159 26698 26698 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+09-14 22:36:37.160 26698 26698 I app_process: The ClassLoaderContext is a special shared library.
+09-14 22:36:37.170 26698 26698 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+09-14 22:36:37.184   594  2683 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:36:37.184   594  2683 I chatty  : uid=1000(system) Binder:594_10 identical 1 line
+09-14 22:36:37.319   594  2683 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:36:37.634  3357  3357 W Thread-44: type=1400 audit(0.0:84063): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:36:37.649 26715 26715 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+09-14 22:36:37.649 26715 26715 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+09-14 22:36:37.649 26715 26715 I AndroidRuntime: Using default boot image
+09-14 22:36:37.646 26715 26715 W app_process: type=1400 audit(0.0:84064): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+09-14 22:36:37.653 26715 26715 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+09-14 22:36:37.653 26715 26715 I AndroidRuntime: Leaving lock profiling enabled
+09-14 22:36:37.653 26715 26715 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+09-14 22:36:37.626     0     0 W audit   : audit_lost=67594 audit_rate_limit=5 audit_backlog_limit=64
+09-14 22:36:37.627     0     0 E audit   : rate limit exceeded
+09-14 22:36:37.654 26715 26715 I app_process: Core platform API reporting enabled, enforcing=false
+09-14 22:36:37.646 26715 26715 W app_process: type=1400 audit(0.0:84065): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+09-14 22:36:37.687 26715 26715 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+09-14 22:36:37.688 26715 26715 I app_process: The ClassLoaderContext is a special shared library.
+09-14 22:36:37.697 26715 26715 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+--------- beginning of system
+09-14 22:36:37.734 23200 26730 W System.err: java.net.SocketException: Broken pipe
+09-14 22:36:37.734 23200 26730 W System.err: 	at java.net.SocketOutputStream.socketWrite0(Native Method)
+09-14 22:36:37.734 23200 26730 W System.err: 	at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:117)
+09-14 22:36:37.734 23200 26730 W System.err: 	at java.net.SocketOutputStream.write(SocketOutputStream.java:149)
+09-14 22:36:37.734 23200 26730 W System.err: 	at io.github.privacystreams.utils.PSDebugSocketServer$SocketSendThread.run(PSDebugSocketServer.java:119)
+09-14 22:36:38.654  3357  3357 W Thread-44: type=1400 audit(0.0:84068): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:36:40.096   594  1018 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.simplemobiletools.notes.pro/.activities.SplashActivity.Orange} from uid 2000
+09-14 22:36:39.678  3357  3357 W Thread-44: type=1400 audit(0.0:84069): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:36:40.099   434   434 I perfetto: ing_service_impl.cc:758 Configured tracing session 13, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+09-14 22:36:40.099   432   432 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=13)
+09-14 22:36:40.103 26740 26742 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:36:40.105   594  1018 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (5434672)
+09-14 22:36:40.105   594  1018 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+09-14 22:36:40.105   594  1018 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+09-14 22:36:40.105   594  1018 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+09-14 22:36:40.105   594  1018 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+09-14 22:36:40.105   594  1018 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.

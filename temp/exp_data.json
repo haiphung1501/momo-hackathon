@@ -1,0 +1,372 @@
+{
+  "app_activities": [
+    "Splash",
+    "Main",
+    "Settings",
+    "GroupContacts",
+    "ViewContact",
+    "EditContact",
+    "InsertOrEditContact",
+    "About",
+    "Customization",
+    "Contributors",
+    "FAQ",
+    "License"
+  ],
+  "visited_activities": {
+    "Main": 7,
+    "EditContact": 4
+  },
+  "task_results": {
+    "Create a new contact named \"Hai\".": {
+      "result": "SUCCESS",
+      "summary": "Jade Green successfully created a new contact named \"Hai Green\" in the Contacts app.",
+      "reflections": [
+        "Jade Green learned that the Contacts app allows users to create new contacts by navigating from the Main page to the EditContact page.",
+        "The process of creating a new contact involves filling in details such as first name, surname, and phone number.",
+        "After saving the new contact, the app automatically navigates back to the Main page where the new contact is listed."
+      ],
+      "num_actions": 5,
+      "num_critiques": 1,
+      "visited_pages_during_task": {
+        "Main": 1
+      },
+      "task_execution_history": [
+        {
+          "description": "Touch on a button that has content_desc \"Create new contact\"",
+          "type": "ACTION",
+          "timestamp": "20:02:35",
+          "page": "Main",
+          "action_data": {
+            "action_type": "touch",
+            "text": null,
+            "direction": null,
+            "name": null,
+            "target_widget_resource_id": "fragment_fab",
+            "target_widget_content_description": "Create new contact",
+            "target_widget_text": null,
+            "target_widget_bounds": [
+              [882, 1780],
+              [1036, 1934]
+            ]
+          },
+          "events": [
+            {
+              "tag": "2024-04-01_200239",
+              "event": {
+                "event_type": "touch",
+                "log_lines": null,
+                "x": null,
+                "y": null,
+                "view": {
+                  "ID": 30,
+                  "view_str": "06ae08b155b52ffd4d928af1d9aae12b",
+                  "widget_type": "ImageButton",
+                  "class": "android.widget.ImageButton",
+                  "content_description": "Create new contact",
+                  "resource_id": "fragment_fab",
+                  "possible_action_types": ["touch"],
+                  "bounds": [
+                    [882, 1780],
+                    [1036, 1934]
+                  ]
+                }
+              },
+              "start_state": "99d0b241bb6048837b2b6da63c70a5fa",
+              "stop_state": "cfbfe9de26b9595cf015556d6c95f9dc",
+              "event_str": "TouchEvent(state=99d0b241bb6048837b2b6da63c70a5fa, view=06ae08b155b52ffd4d928af1d9aae12b(MainActivity/ImageButton-))",
+              "task": "Create a new contact named \"Hai\".",
+              "view_image_dir": "../evaluation/data_new/contact\\views/view_06ae08b155b52ffd4d928af1d9aae12b.png"
+            }
+          ]
+        },
+        {
+          "description": "After touching the \"Create new contact\" button, the main screen transitions to the \"EditContact\" screen where various buttons and text fields are displayed to allow for creating a new contact, including options to change the photo, toggle favorite status, and input contact details such as name, number, email, address, and birthday. (page changed from Main to EditContact)",
+          "type": "OBSERVATION",
+          "timestamp": "20:02:40",
+          "page": "EditContact",
+          "action_data": null,
+          "events": []
+        },
+        {
+          "description": "Fill a button that has text \"First name\" with \"Hai\"",
+          "type": "ACTION",
+          "timestamp": "20:02:46",
+          "page": "EditContact",
+          "action_data": {
+            "action_type": "set_text",
+            "text": "Hai",
+            "direction": null,
+            "name": null,
+            "target_widget_resource_id": "contact_first_name",
+            "target_widget_content_description": null,
+            "target_widget_text": "First name",
+            "target_widget_bounds": [
+              [143, 858],
+              [1036, 974]
+            ]
+          },
+          "events": [
+            {
+              "tag": "2024-04-01_200250",
+              "event": {
+                "event_type": "set_text",
+                "log_lines": null,
+                "x": null,
+                "y": null,
+                "view": {
+                  "ID": 12,
+                  "view_str": "40c6a9ce13e4a9552432cccb04929b96",
+                  "widget_type": "AutoCompleteTextView",
+                  "class": "android.widget.AutoCompleteTextView",
+                  "text": "First name",
+                  "resource_id": "contact_first_name",
+                  "possible_action_types": ["touch", "long_touch", "set_text"],
+                  "bounds": [
+                    [143, 858],
+                    [1036, 974]
+                  ]
+                },
+                "text": "Hai"
+              },
+              "start_state": "cfbfe9de26b9595cf015556d6c95f9dc",
+              "stop_state": "3398f32bb6647b7c4f1a3b0e720b6d3b",
+              "event_str": "SetTextEvent(state=cfbfe9de26b9595cf015556d6c95f9dc, view=40c6a9ce13e4a9552432cccb04929b96(EditContactActivity/AutoCompleteTextView-First name), text=Hai)",
+              "task": "Create a new contact named \"Hai\".",
+              "view_image_dir": "../evaluation/data_new/contact\\views/view_40c6a9ce13e4a9552432cccb04929b96.png"
+            }
+          ]
+        },
+        {
+          "description": "The button with the text \"First name\" has been focused and its text has been changed to \"Hai\".",
+          "type": "OBSERVATION",
+          "timestamp": "20:02:51",
+          "page": "EditContact",
+          "action_data": null,
+          "events": []
+        },
+        {
+          "description": "Fill a button that has text \"Surname\" with \"Green\"",
+          "type": "ACTION",
+          "timestamp": "20:02:58",
+          "page": "EditContact",
+          "action_data": {
+            "action_type": "set_text",
+            "text": "Green",
+            "direction": null,
+            "name": null,
+            "target_widget_resource_id": "contact_surname",
+            "target_widget_content_description": null,
+            "target_widget_text": "Surname",
+            "target_widget_bounds": [
+              [143, 1007],
+              [1036, 1123]
+            ]
+          },
+          "events": [
+            {
+              "tag": "2024-04-01_200301",
+              "event": {
+                "event_type": "set_text",
+                "log_lines": null,
+                "x": null,
+                "y": null,
+                "view": {
+                  "ID": 13,
+                  "view_str": "ce6ebf13e7a44868e87745e7f138d0a9",
+                  "widget_type": "AutoCompleteTextView",
+                  "class": "android.widget.AutoCompleteTextView",
+                  "text": "Surname",
+                  "resource_id": "contact_surname",
+                  "possible_action_types": ["touch", "long_touch", "set_text"],
+                  "bounds": [
+                    [143, 1007],
+                    [1036, 1123]
+                  ]
+                },
+                "text": "Green"
+              },
+              "start_state": "3398f32bb6647b7c4f1a3b0e720b6d3b",
+              "stop_state": "e926d10fc016f4c7a7af7b398fb80c83",
+              "event_str": "SetTextEvent(state=3398f32bb6647b7c4f1a3b0e720b6d3b, view=ce6ebf13e7a44868e87745e7f138d0a9(EditContactActivity/AutoCompleteTextView-Surname), text=Green)",
+              "task": "Create a new contact named \"Hai\".",
+              "view_image_dir": "../evaluation/data_new/contact\\views/view_ce6ebf13e7a44868e87745e7f138d0a9.png"
+            }
+          ]
+        },
+        {
+          "description": "The \"Surname\" button has been filled with the text \"Green\" and is now in focus.",
+          "type": "OBSERVATION",
+          "timestamp": "20:03:02",
+          "page": "EditContact",
+          "action_data": null,
+          "events": []
+        },
+        {
+          "description": "Fill a textfield that has text \"Number\" with \"081-827-7650\"",
+          "type": "ACTION",
+          "timestamp": "20:03:09",
+          "page": "EditContact",
+          "action_data": {
+            "action_type": "set_text",
+            "text": "081-827-7650",
+            "direction": null,
+            "name": null,
+            "target_widget_resource_id": "contact_number",
+            "target_widget_content_description": null,
+            "target_widget_text": "Number",
+            "target_widget_bounds": [
+              [143, 1156],
+              [843, 1272]
+            ]
+          },
+          "events": [
+            {
+              "tag": "2024-04-01_200312",
+              "event": {
+                "event_type": "set_text",
+                "log_lines": null,
+                "x": null,
+                "y": null,
+                "view": {
+                  "ID": 17,
+                  "view_str": "16e7117c20ec8a683c4f4182b3e64609",
+                  "widget_type": "EditText",
+                  "class": "android.widget.EditText",
+                  "text": "Number",
+                  "resource_id": "contact_number",
+                  "possible_action_types": ["touch", "long_touch", "set_text"],
+                  "bounds": [
+                    [143, 1156],
+                    [843, 1272]
+                  ]
+                },
+                "text": "081-827-7650"
+              },
+              "start_state": "e926d10fc016f4c7a7af7b398fb80c83",
+              "stop_state": "f26ed497a32a7e4b43877ba9e04808c0",
+              "event_str": "SetTextEvent(state=e926d10fc016f4c7a7af7b398fb80c83, view=16e7117c20ec8a683c4f4182b3e64609(EditContactActivity/EditText-Number), text=081-827-7650)",
+              "task": "Create a new contact named \"Hai\".",
+              "view_image_dir": "../evaluation/data_new/contact\\views/view_16e7117c20ec8a683c4f4182b3e64609.png"
+            }
+          ]
+        },
+        {
+          "description": "The textfield with the label \"Number\" has been successfully filled with the value \"081-827-7650\".",
+          "type": "OBSERVATION",
+          "timestamp": "20:03:13",
+          "page": "EditContact",
+          "action_data": null,
+          "events": []
+        },
+        {
+          "description": "Jade Green has correctly filled in the name and number fields for the new contact. However, they have not yet saved the contact. Jade Green needs to touch the button with the content description \"Save\" to complete the task of creating a new contact named \"Hai\".",
+          "type": "CRITIQUE",
+          "timestamp": "20:03:21",
+          "page": "EditContact",
+          "action_data": null,
+          "events": []
+        },
+        {
+          "description": "Touch on a button that has content_desc \"Save\"",
+          "type": "ACTION",
+          "timestamp": "20:03:28",
+          "page": "EditContact",
+          "action_data": {
+            "action_type": "touch",
+            "text": null,
+            "direction": null,
+            "name": null,
+            "target_widget_resource_id": "save",
+            "target_widget_content_description": "Save",
+            "target_widget_text": null,
+            "target_widget_bounds": [
+              [837, 88],
+              [969, 220]
+            ]
+          },
+          "events": [
+            {
+              "tag": "2024-04-01_200331",
+              "event": {
+                "event_type": "touch",
+                "log_lines": null,
+                "x": null,
+                "y": null,
+                "view": {
+                  "ID": 52,
+                  "view_str": "98ebf4e64c4b4ca18bb9025a4752fab3",
+                  "widget_type": "Button",
+                  "class": "android.widget.Button",
+                  "content_description": "Save",
+                  "resource_id": "save",
+                  "possible_action_types": ["touch"],
+                  "bounds": [
+                    [837, 88],
+                    [969, 220]
+                  ]
+                }
+              },
+              "start_state": "f26ed497a32a7e4b43877ba9e04808c0",
+              "stop_state": "016ac5cefdd67bdc3a2e71360808c3be",
+              "event_str": "TouchEvent(state=f26ed497a32a7e4b43877ba9e04808c0, view=98ebf4e64c4b4ca18bb9025a4752fab3(EditContactActivity/Button-))",
+              "task": "Create a new contact named \"Hai\".",
+              "view_image_dir": "../evaluation/data_new/contact\\views/view_98ebf4e64c4b4ca18bb9025a4752fab3.png"
+            }
+          ]
+        },
+        {
+          "description": "After touching the \"Save\" button, the previous EditContact screen is replaced by the Main screen. The Main screen now displays a search bar, sort and filter buttons, and a list of contacts including \"Hai Green\", \"Hao Pham\", and a button for creating a new contact. (page changed from EditContact to Main)",
+          "type": "OBSERVATION",
+          "timestamp": "20:03:33",
+          "page": "Main",
+          "action_data": null,
+          "events": []
+        }
+      ]
+    }
+  },
+  "API_usage": {
+    "gpt-4-0613": {
+      "prompt_tokens": 8801,
+      "completion_tokens": 650,
+      "total_tokens": 9451
+    },
+    "gpt-3.5-turbo-16k-0613": {
+      "prompt_tokens": 34335,
+      "completion_tokens": 886,
+      "total_tokens": 35221
+    },
+    "gpt-3.5-turbo-0613": {
+      "prompt_tokens": 24197,
+      "completion_tokens": 1634,
+      "total_tokens": 25831
+    }
+  },
+  "API_response_time": {
+    "gpt-4-0613": [
+      7.18151593208313, 4.7551727294921875, 4.551100492477417,
+      10.708408832550049, 2.8490467071533203
+    ],
+    "gpt-3.5-turbo-16k-0613": [
+      0.8790526390075684, 3.5716445446014404, 1.195159912109375,
+      1.2850148677825928, 3.6492512226104736, 0.9638655185699463,
+      1.2587952613830566, 2.6545517444610596, 0.8682000637054443,
+      1.6773874759674072, 2.4365546703338623, 0.8702185153961182,
+      0.6785068511962891, 0.7533924579620361
+    ],
+    "gpt-3.5-turbo-0613": [
+      1.1242527961730957, 1.1781373023986816, 1.0312538146972656,
+      0.6641428470611572, 0.5786342620849609, 1.0608758926391602,
+      1.07960844039917, 0.9415550231933594, 0.6704177856445312,
+      1.1460185050964355, 1.0180690288543701, 1.1633460521697998,
+      1.0133309364318848, 2.006390333175659, 0.7123334407806396,
+      2.1706702709198, 0.7174463272094727, 1.0891532897949219,
+      3.569514751434326, 0.636730432510376, 2.1742961406707764,
+      4.256469488143921, 1.2533326148986816, 1.8238027095794678,
+      1.4932000637054443, 1.0180072784423828, 3.9832353591918945,
+      1.1191587448120117, 1.504676342010498, 3.7667996883392334,
+      1.1704206466674805, 1.082010269165039
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+droidagent.agent:INFO - 2025-09-14 22:30:33,927: Agent Config App Name: Notes
+droidagent.agent:INFO - 2025-09-14 22:30:33,937: Initialized an Agent with ID: Notes
+droidagent.agent:INFO - 2025-09-14 22:30:34,130: Target App: Notes (com.simplemobiletools.notes.pro)
+droidagent.agent:INFO - 2025-09-14 22:30:34,130: Ultimate Goal: Delete the note 'Diary'
+droidagent.agent:INFO - 2025-09-14 22:30:34,627: Step 1, Mode: plan
+droidagent.agent:INFO - 2025-09-14 22:30:34,627: Current Activity Coverage: 1 / 10
+droidagent.model:WARNING - 2025-09-14 22:30:38,010: Function calling not fully supported with Gemini. Returning text response.
+droidagent.model:WARNING - 2025-09-14 22:30:38,646: Function calling not fully supported with Gemini. Returning text response.
+droidagent.model:WARNING - 2025-09-14 22:30:40,340: Function calling not fully supported with Gemini. Returning text response.
+droidagent.agent:INFO - 2025-09-14 22:30:40,344: Step 2, Mode: plan
+droidagent.agent:INFO - 2025-09-14 22:30:40,344: Current Activity Coverage: 1 / 10

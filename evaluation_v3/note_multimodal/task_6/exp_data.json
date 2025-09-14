@@ -1,0 +1,20 @@
+{
+  "app_activities": [
+    "ManageBlockedNumbers",
+    "WidgetConfigure",
+    "About",
+    "License",
+    "Splash",
+    "Customization",
+    "Settings",
+    "Contributors",
+    "FAQ",
+    "Main"
+  ],
+  "visited_activities": {
+    "Main": 1
+  },
+  "task_results": {},
+  "API_usage": {},
+  "API_response_time": {}
+}

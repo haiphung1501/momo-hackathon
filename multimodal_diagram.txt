@@ -1,0 +1,98 @@
+VISIDROID: Multimodal Test Script Generation Methodology
+================================================================
+
+Task Goal ──────────────────────────────────────────────────────────┐
+                                                                     │
+┌─────────────────────────────────────────────────────────────────────┐
+│                    MULTIMODAL AGENT SYSTEM                          │
+└─────────────────────────────────────────────────────────────────────┘
+                                                                     │
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐    │
+│   Action        │    │   Observer      │    │   Verifier      │    │
+│   Selector      │    │   (LLM)         │    │   (LMM)         │    │
+│   (LLM)         │    │                 │    │                 │    │
+│   [1]           │    │   [2]           │    │   [3]           │    │
+└─────────────────┘    └─────────────────┘    └─────────────────┘    │
+         │                       │                       │            │
+         │                       │                       │            │
+         ▼                       ▼                       ▼            │
+┌─────────────────────────────────────────────────────────────────────┐
+│                         EXECUTOR                                    │
+│                                                                     │
+│  ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐  │
+│  │   Action        │    │   UI Changes    │    │   Screenshot    │  │
+│  │   Execution     │───▶│   Detection     │───▶│   Capture       │  │
+│  └─────────────────┘    └─────────────────┘    └─────────────────┘  │
+└─────────────────────────────────────────────────────────────────────┘
+         │                       │                       │
+         │                       │                       │
+         ▼                       ▼                       ▼
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│   Mobile        │    │   State         │    │   Visual        │
+│   Device        │    │   Changes       │    │   Analysis      │
+│   (Real/Sim)    │    │   Log           │    │   (Vision API)  │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+         │                       │                       │
+         │                       │                       │
+         └───────────────────────┼───────────────────────┘
+                                 │
+                                 ▼
+┌─────────────────────────────────────────────────────────────────────┐
+│                    MULTIMODAL REASONING                             │
+│                                                                     │
+│  ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐  │
+│  │   Text-Vision   │    │   Task          │    │   Action        │  │
+│  │   Fusion        │    │   Completion    │    │   Validation    │  │
+│  │                 │    │   Detection     │    │                 │  │
+│  └─────────────────┘    └─────────────────┘    └─────────────────┘  │
+└─────────────────────────────────────────────────────────────────────┘
+                                 │
+                                 ▼
+┌─────────────────────────────────────────────────────────────────────┐
+│                    SEQUENCE PROCESSING                              │
+│                                                                     │
+│  ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐  │
+│  │   Sequence of   │    │   Sequence      │    │   Test Script   │  │
+│  │   Actions       │───▶│   Ranking       │───▶│   Generator     │  │
+│  │   [4]           │    │   [5]           │    │   [6]           │  │
+│  └─────────────────┘    └─────────────────┘    └─────────────────┘  │
+└─────────────────────────────────────────────────────────────────────┘
+                                 │
+                                 ▼
+                            Test Script
+
+================================================================
+KEY MULTIMODAL FEATURES:
+================================================================
+
+1. VISION PROCESSING:
+   • Screenshot → Base64 → Vision API → Visual Understanding
+   • Real-time UI state analysis
+   • Visual element recognition
+
+2. MULTIMODAL INTEGRATION:
+   • Text + Vision = Comprehensive understanding
+   • Task context + Visual state = Better action planning
+   • Visual feedback + Textual history = Accurate verification
+
+3. REAL-TIME ADAPTATION:
+   • Continuous visual monitoring
+   • Dynamic action adjustment
+   • Visual state validation
+
+4. ENHANCED ACCURACY:
+   • Visual confirmation of actions
+   • Multimodal task completion detection
+   • Visual-textual correlation for better context
+
+================================================================
+TECHNICAL IMPLEMENTATION:
+================================================================
+
+• Vision API: GPT-4-turbo-2024-04-09 with vision capabilities
+• Image Processing: Base64 encoding for API transmission
+• Multimodal Fusion: Text + Image input format
+• Real-time Analysis: Continuous screenshot monitoring
+• State Management: Visual + Textual state tracking
+
+================================================================ 

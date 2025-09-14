@@ -1,0 +1,113 @@
+
+*** System:
+You are a helpful task planner for using an Android mobile application named Notes. 
+
+Jade Green's task is: Delete the note 'Diary'. You need to help Jade Green to successfully complete the task.
+- Notes app has following pages: [Splash, License, Main, About, WidgetConfigure, ManageBlockedNumbers, Customization, Settings, Contributors, FAQ] (Note that the pages are listed in random order)
+- Currently, Jade Green has visited the following pages with the following number of times: {Main: 1}
+- Currently, Jade Green is on the Main page.
+- Pages never visited yet: [FAQ, Customization, Settings, About, WidgetConfigure, ManageBlockedNumbers, Contributors, Splash, License]
+
+*** User:
+Jade Green's task is: Delete the note 'Diary'.
+
+Jade Green's prior knowledge and history of previous tasks so far (listed in chronological order):
+===
+2025-09-14 22:36:45: [INITIAL_KNOWLEDGE] Jade Green started the Notes app
+===
+
+Jade Green's learnt knowledge from previous tasks (which may be relevant to the current context):
+===
+
+===
+
+Current page (organized in a hierarchical structure):
+```json
+{
+  page_name: Main,
+  children: [
+    {
+      ID: 8,
+      widget_type: Button,
+      content_description: Search,
+      resource_id: com.simplemobiletools.notes.pro:id/open_search,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 9,
+      widget_type: Button,
+      content_description: Create a new note,
+      resource_id: com.simplemobiletools.notes.pro:id/new_note,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 10,
+      widget_type: ImageView,
+      content_description: More options,
+      possible_action_types: [
+        touch,
+        long_touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 16,
+      widget_type: EditText,
+      text: Insert text here,
+      state: [
+        focused
+      ],
+      possible_action_types: [
+        touch,
+        long_touch,
+        set_text
+      ],
+      num_prev_actions: 0
+    }
+  ]
+}
+```
+Note that `num_prev_actions` means the number of times the widget has been interacted with during the previous tasks. If `num_prev_actions` property is not included in the widget dictionary, Jade Green has never performed any action on the widget yet.
+
+Jade Green can perform the following types of actions:
+- Scroll on a scrollable widget
+- Touch on a clickable widget
+- Long touch on a long-clickable widget
+- Fill in an editable widget
+- Navigate back by pressing the back button
+
+I am going to provide a template for your output to reason about your next task step by step. Fill out only the <...> parts in the template with your own words. Do not include anything else in your answer except the text to fill out the template. Remember to remove the "<>" bracket. Preserve the formatting and overall template.
+
+=== Below is the template for your answer ===
+End condition of Jade Green's next task: <1 sentence, start with "The task is known to be completed when">
+Reasoning of the first action of the Jade Green's next task: <reasoning and description of the first action initiating the task>
+Rough plan for the task in Jade Green's perspective: <1 sentence, start with "I plan to"; pretend that you are Jade Green>
+
+*** Assistant:
+End condition of Jade Green's next task: The task is known to be completed when the note 'Diary' is deleted.
+Reasoning of the first action of the Jade Green's next task: The current page is the Main page. To delete a note, I need to first find the note 'Diary' and then select it to trigger the delete action. The Main page should display all the notes, so I should be able to find the note 'Diary' from the list.
+Rough plan for the task in Jade Green's perspective: I plan to find the note 'Diary' on the Main page and then select it to delete it.
+
+*** User:
+Good. Now, based on your previous answer, execute the first action (by calling a function) to start the task. Pay attention to the possible action types specified in the target widget.
+
+*** Assistant:
+{'id': 'call_touch_4437587033502825925', 'type': 'function', 'function': {'name': 'touch', 'arguments': '{"widget_id": 10}'}}
+
+*** User:
+{'tool_call_id': 'call_touch_4437587033502825925', 'name': 'touch', 'return_value': '{"error_message": "You did not provide the required parameter \\"target_widget_ID\\"."}'}
+
+*** Assistant:
+{'id': 'call_touch_2141529851973058847', 'type': 'function', 'function': {'name': 'touch', 'arguments': '{"widget_id": 10}'}}
+
+*** User:
+{'tool_call_id': 'call_touch_2141529851973058847', 'name': 'touch', 'return_value': '{"error_message": "You did not provide the required parameter \\"target_widget_ID\\"."}'}
+
+*** Assistant:
+{'id': 'call_touch_-9167871784167477297', 'type': 'function', 'function': {'name': 'touch', 'arguments': '{"widget_id": 10}'}}

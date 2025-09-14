@@ -1,0 +1,55 @@
+--------- beginning of main
+09-14 22:16:00.046  3357  3357 W Thread-44: type=1400 audit(0.0:82698): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:16:01.054  3357  3357 I chatty  : uid=10130(vn.momo.platform.test) identical 1 line
+09-14 22:16:02.090  3357  3357 W Thread-44: type=1400 audit(0.0:82700): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:16:02.194 23767 23769 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:16:02.224 23772 23774 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:16:02.342 23788 23790 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+--------- beginning of kernel
+09-14 22:16:02.432 23798 23803 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:16:02.467 23804 23807 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:16:02.602 23819 23821 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:16:02.739 23829 23829 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+09-14 22:16:02.739 23829 23829 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+09-14 22:16:02.739 23829 23829 I AndroidRuntime: Using default boot image
+09-14 22:16:02.739 23829 23829 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+09-14 22:16:02.739 23829 23829 I AndroidRuntime: Leaving lock profiling enabled
+09-14 22:16:02.739 23829 23829 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+09-14 22:16:02.741 23829 23829 I app_process: Core platform API reporting enabled, enforcing=false
+09-14 22:16:02.734 23829 23829 W app_process: type=1400 audit(0.0:82701): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+09-14 22:16:02.812 23829 23829 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+09-14 22:16:02.813 23829 23829 I app_process: The ClassLoaderContext is a special shared library.
+09-14 22:16:02.822 23829 23829 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+09-14 22:16:02.834   594  2683 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+--------- beginning of system
+09-14 22:14:07.001   594   895 I chatty  : uid=1000(system) Thread-9 expire 2 lines
+09-14 22:14:07.162   594   895 E ClipboardService: Denying clipboard access to vn.momo.platform.test, application is not in focus nor is it a system service for user 0
+09-14 22:16:03.053   594   895 E ClipboardService: Denying clipboard access to vn.momo.platform.test, application is not in focus nor is it a system service for user 0
+09-14 22:16:02.835   594  2683 I chatty  : uid=1000(system) Binder:594_10 identical 1 line
+09-14 22:16:02.971   594  2683 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:16:03.110  3357  3357 W Thread-44: type=1400 audit(0.0:82705): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:16:03.313 23846 23846 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+09-14 22:16:03.313 23846 23846 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+09-14 22:16:03.313 23846 23846 I AndroidRuntime: Using default boot image
+09-14 22:16:03.313 23846 23846 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+09-14 22:16:03.313 23846 23846 I AndroidRuntime: Leaving lock profiling enabled
+09-14 22:16:03.310 23846 23846 W app_process: type=1400 audit(0.0:82706): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+09-14 22:16:03.317 23846 23846 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+09-14 22:16:03.290     0     0 W audit   : audit_lost=67587 audit_rate_limit=5 audit_backlog_limit=64
+09-14 22:16:03.294     0     0 E audit   : rate limit exceeded
+09-14 22:16:03.319 23846 23846 I app_process: Core platform API reporting enabled, enforcing=false
+09-14 22:16:03.310 23846 23846 W app_process: type=1400 audit(0.0:82707): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+09-14 22:16:03.363 23846 23846 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+09-14 22:16:03.365 23846 23846 I app_process: The ClassLoaderContext is a special shared library.
+09-14 22:16:03.374 23846 23846 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+09-14 22:16:04.150  3357  3357 W Thread-44: type=1400 audit(0.0:82710): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:16:04.265   242   245 E android.system.suspend@1.0-service: Error opening kernel wakelock stats for: wakeup34: Permission denied
+09-14 22:16:04.267   242   245 E android.system.suspend@1.0-service: Error opening kernel wakelock stats for: wakeup35: Permission denied
+09-14 22:16:04.262   242   242 W Binder:242_2: type=1400 audit(0.0:82711): avc: denied { read } for name="wakeup34" dev="sysfs" ino=19700 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+09-14 22:16:05.154  3357  3357 W Thread-44: type=1400 audit(0.0:82713): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:16:05.289   242   245 E android.system.suspend@1.0-service: Error opening kernel wakelock stats for: wakeup34: Permission denied
+09-14 22:16:05.291   242   245 E android.system.suspend@1.0-service: Error opening kernel wakelock stats for: wakeup35: Permission denied
+09-14 22:16:05.286   242   242 W Binder:242_2: type=1400 audit(0.0:82714): avc: denied { read } for name="wakeup34" dev="sysfs" ino=19700 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+09-14 22:16:05.785   594  1390 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.simplemobiletools.notes.pro/.activities.SplashActivity.Orange} from uid 2000
+09-14 22:16:05.788   434   434 I perfetto: ing_service_impl.cc:758 Configured tracing session 10, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+09-14 22:16:05.788   432   432 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=10)

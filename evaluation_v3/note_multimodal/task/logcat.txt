@@ -1,0 +1,60 @@
+--------- beginning of system
+09-14 22:11:37.035   594   895 E ClipboardService: Denying clipboard access to vn.momo.platform.test, application is not in focus nor is it a system service for user 0
+--------- beginning of main
+09-14 22:11:36.566  3357  3357 I chatty  : uid=10130(vn.momo.platform.test) expire 8 lines
+09-14 22:11:37.566  3357  3357 W Thread-44: type=1400 audit(0.0:82369): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:11:38.382 23173 23175 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:11:38.406  2812  2812 I abb     : StartCommandInProcess(73657474696e67730067657400656e61 settings.get.ena [truncated])
+09-14 22:11:38.413  2812  2816 I abb     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:11:38.406   594   594 W Binder:594_1: type=1400 audit(0.0:82370): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+09-14 22:11:38.416  2812  2812 I abb     : StartCommandInProcess(7061636b61676500696e7374616c6c00 package.install. [truncated])
+09-14 22:11:38.406   594   594 W Binder:594_1: type=1400 audit(0.0:82371): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+09-14 22:11:38.406   594   594 I chatty  : uid=1000(system) Binder:594_3 identical 1 line
+09-14 22:11:38.450   594   594 W Binder:594_1: type=1400 audit(0.0:82373): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+09-14 22:11:38.606  3357  3357 W Thread-44: type=1400 audit(0.0:82374): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:11:38.614   594   764 I PackageParser2: Parse times for '/data/app/vmdl27687027.tmp': parse=127ms, update_cache=0 ms
+09-14 22:11:38.620   594   764 W RuleEvaluation: Integrity rule files are not available.
+09-14 22:11:38.622   594   681 I PackageManager: Integrity check passed for file:///data/app/vmdl27687027.tmp
+09-14 22:11:38.639   594   681 I PackageManager: Permission ownership changed. Updating all permissions.
+09-14 22:11:38.718   448   455 E installd: Couldn't opendir /data/app/vmdl27687027.tmp: No such file or directory
+09-14 22:11:38.719   448   455 E installd: Failed to delete /data/app/vmdl27687027.tmp: No such file or directory
+09-14 22:11:38.721  2812  2816 I abb     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:11:38.718   594   594 W Binder:594_1: type=1400 audit(0.0:82375): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+09-14 22:11:38.718   594   594 I chatty  : uid=1000(system) Binder:594_3 identical 1 line
+09-14 22:11:38.718   594   594 W Binder:594_1: type=1400 audit(0.0:82377): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+09-14 22:11:38.739   594   654 I RoleManagerService: Granting default roles...
+09-14 22:11:38.742   594   646 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.ylimit.droidbotapp flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+09-14 22:11:38.743   594   663 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.ylimit.droidbotapp flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+09-14 22:11:38.743  1668  1668 I MediaProvider: Invalidating LocalCallingIdentity cache for package io.github.ylimit.droidbotapp. Reason: package android.intent.action.PACKAGE_ADDED
+09-14 22:11:38.743   594   752 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+09-14 22:11:38.746   594   594 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: DDC.oR@AJo
+09-14 22:11:38.788 23182 23184 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:11:38.798   957  2645 I PermissionControllerServiceImpl: Updating user sensitive for uid 10131
+09-14 22:11:38.830   594   662 W VoiceInteractionManager: no available voice recognition services found for user 0
+09-14 22:11:38.841 23189 23190 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:11:38.882  1148  2055 E FrameEvents: updateAcquireFence: Did not find frame.
+09-14 22:11:38.918 23195 23197 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:11:38.951   594   604 I system_server: Background concurrent copying GC freed 165502(7993KB) AllocSpace objects, 37(1900KB) LOS objects, 49% free, 10MB/20MB, paused 942us total 233.887ms
+09-14 22:11:38.969   594   664 W ActivityManager: Slow operation: 126ms so far, now at startProcess: returned from zygote!
+09-14 22:11:38.977   594   664 W ActivityManager: Slow operation: 134ms so far, now at startProcess: done updating battery stats
+09-14 22:11:38.977   594   664 W ActivityManager: Slow operation: 135ms so far, now at startProcess: building log message
+09-14 22:11:38.977   594   664 I ActivityManager: Start proc 23200:io.github.ylimit.droidbotapp/u0a131 for service {io.github.ylimit.droidbotapp/io.github.privacystreams.accessibility.PSAccessibilityService}
+09-14 22:11:38.978   594   664 W ActivityManager: Slow operation: 135ms so far, now at startProcess: starting to update pids map
+09-14 22:11:38.978   594   664 W ActivityManager: Slow operation: 135ms so far, now at startProcess: done updating pids map
+09-14 22:11:38.984   594   656 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+09-14 22:11:38.984 23200 23200 I mit.droidbotap: Late-enabling -Xcheck:jni
+09-14 22:11:39.067 23200 23200 I mit.droidbotap: Unquickening 12 vdex files!
+09-14 22:11:39.072 23200 23200 W mit.droidbotap: Unexpected CPU variant for X86 using defaults: x86_64
+09-14 22:11:39.080 23212 23216 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:11:39.092   413   447 I adbd    : jdwp connection from 23200
+09-14 22:11:39.108   413   413 E adbd    : failed to connect to socket 'tcp:7336': Connection refused
+09-14 22:11:39.194   413   413 I chatty  : uid=2000(shell) /apex/com.android.adbd/bin/adbd identical 2 lines
+09-14 22:11:39.240   413   413 E adbd    : failed to connect to socket 'tcp:7336': Connection refused
+09-14 22:11:39.290   413   413 E adbd    : failed to connect to socket 'tcp:7336': Connection refused
+09-14 22:11:39.348   413   413 E adbd    : failed to connect to socket 'tcp:7336': Connection refused
+--------- beginning of kernel
+09-14 22:11:39.405 23244 23248 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:11:39.430  1497  1497 I InputAttributes: InputType.TYPE_NULL is specified
+09-14 22:11:39.433   371   371 I android.hardware.vibrator-service.example: Vibrator reporting capabilities
+09-14 22:11:39.444 23249 23252 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:11:39.473  1497  1585 I LatinIME:LogUtils: Dictionary info: dictionary = UserHistoryDictionary.en_US ; version = 1757582995 ; date = 1757862699

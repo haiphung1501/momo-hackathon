@@ -1,0 +1,61 @@
+{
+  "agent_output_dir": "D:\\Code\\Work\\KhoaLuan\\droidagent\\evaluation_v3\\note_multimodal\\task_1",
+  "app_name": "Notes",
+  "package_name": "com.simplemobiletools.notes.pro",
+  "app_activities": [
+    "About",
+    "Customization",
+    "Settings",
+    "ManageBlockedNumbers",
+    "Contributors",
+    "Splash",
+    "FAQ",
+    "License",
+    "WidgetConfigure",
+    "Main"
+  ],
+  "llm_provider": "openai",
+  "actor_model": "gpt-4o",
+  "observer_model": "gpt-4o",
+  "planner_model": "gpt-4o",
+  "reflector_model": "gpt-4o",
+  "verifier_model": "gpt-4o",
+  "activity_name_map": {
+    "Orange": "com.simplemobiletools.notes.pro.activities.SplashActivity.Orange",
+    "About": "com.simplemobiletools.commons.activities.AboutActivity",
+    "Customization": "com.simplemobiletools.commons.activities.CustomizationActivity",
+    "Settings": "com.simplemobiletools.notes.pro.activities.SettingsActivity",
+    "ManageBlockedNumbers": "com.simplemobiletools.commons.activities.ManageBlockedNumbersActivity",
+    "Contributors": "com.simplemobiletools.commons.activities.ContributorsActivity",
+    "Splash": "com.simplemobiletools.notes.pro.activities.SplashActivity",
+    "FAQ": "com.simplemobiletools.commons.activities.FAQActivity",
+    "License": "com.simplemobiletools.commons.activities.LicenseActivity",
+    "WidgetConfigure": "com.simplemobiletools.notes.pro.activities.WidgetConfigureActivity",
+    "Main": "com.simplemobiletools.notes.pro.activities.MainActivity"
+  },
+  "persona": {
+    "name": "Jade Green",
+    "ultimate_goal": "Delete the note 'Diary'",
+    "initial_knowledge": [
+      "Jade Green started the Notes app"
+    ],
+    "profile": "(The username and password is what Jade Green generally uses for their accounts.)\n- name: Jade Green\n- phone: 081-827-7650\n- email: anony1017mous@gmail.com\n- username: tester.green\n- password: green1029*\n- date_of_birth: 1997-10-29\n- age: 25\n- self_introduction: I am a 25-year-old graduate student studying computer science.\n- train: 3\n- phase: training_phase\n- evaluate: None\n- ultimate_goal: Delete the note 'Diary'\n- initial_knowledge: ['Jade Green started the Notes app']",
+    "profile_dict": {
+      "name": "Jade Green",
+      "phone": "081-827-7650",
+      "email": "anony1017mous@gmail.com",
+      "username": "tester.green",
+      "password": "green1029*",
+      "date_of_birth": "1997-10-29",
+      "age": "25",
+      "self_introduction": "I am a 25-year-old graduate student studying computer science.",
+      "train": 3,
+      "phase": "training_phase",
+      "evaluate": null,
+      "ultimate_goal": "Delete the note 'Diary'",
+      "initial_knowledge": [
+        "Jade Green started the Notes app"
+      ]
+    }
+  }
+}

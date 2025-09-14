@@ -1,0 +1,63 @@
+--------- beginning of main
+09-14 22:34:30.298  3357  3357 I chatty  : uid=10130(vn.momo.platform.test) expire 1 line
+09-14 22:34:31.342  3357  3357 W Thread-44: type=1400 audit(0.0:83914): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:34:32.284 26229 26231 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:34:32.316 26234 26236 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:34:32.374  3357  3357 W Thread-44: type=1400 audit(0.0:83915): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:34:32.453 26250 26252 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+--------- beginning of kernel
+09-14 22:34:32.723 26281 26283 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:34:32.854 26291 26291 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+09-14 22:34:32.855 26291 26291 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+09-14 22:34:32.855 26291 26291 I AndroidRuntime: Using default boot image
+09-14 22:34:32.855 26291 26291 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+09-14 22:34:32.855 26291 26291 I AndroidRuntime: Leaving lock profiling enabled
+09-14 22:34:32.855 26291 26291 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+09-14 22:34:32.856 26291 26291 I app_process: Core platform API reporting enabled, enforcing=false
+09-14 22:34:32.850 26291 26291 W app_process: type=1400 audit(0.0:83916): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+09-14 22:34:32.894 26291 26291 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+09-14 22:34:32.896 26291 26291 I app_process: The ClassLoaderContext is a special shared library.
+09-14 22:34:32.905 26291 26291 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+09-14 22:34:32.918   594  1018 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:34:32.919   594  1018 I chatty  : uid=1000(system) Binder:594_8 identical 1 line
+09-14 22:34:33.054   594  1018 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:34:33.382  3357  3357 W Thread-44: type=1400 audit(0.0:83920): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:34:33.390 26308 26308 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+09-14 22:34:33.386 26308 26308 W app_process: type=1400 audit(0.0:83921): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+09-14 22:34:33.367     0     0 W audit   : audit_lost=67590 audit_rate_limit=5 audit_backlog_limit=64
+09-14 22:34:33.368     0     0 E audit   : rate limit exceeded
+09-14 22:34:33.394 26308 26308 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+09-14 22:34:33.394 26308 26308 I AndroidRuntime: Using default boot image
+09-14 22:34:33.394 26308 26308 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+09-14 22:34:33.394 26308 26308 I AndroidRuntime: Leaving lock profiling enabled
+09-14 22:34:33.394 26308 26308 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+09-14 22:34:33.395 26308 26308 I app_process: Core platform API reporting enabled, enforcing=false
+09-14 22:34:33.431 26308 26308 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+09-14 22:34:33.432 26308 26308 I app_process: The ClassLoaderContext is a special shared library.
+09-14 22:34:33.439 26308 26308 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+--------- beginning of system
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.474   594  1390 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+09-14 22:34:33.570 23200 26323 W System.err: java.net.SocketException: Broken pipe
+09-14 22:34:33.570 23200 26323 W System.err: 	at java.net.SocketOutputStream.socketWrite0(Native Method)
+09-14 22:34:33.570 23200 26323 W System.err: 	at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:117)
+09-14 22:34:33.570 23200 26323 W System.err: 	at java.net.SocketOutputStream.write(SocketOutputStream.java:149)
+09-14 22:34:33.571 23200 26323 W System.err: 	at io.github.privacystreams.utils.PSDebugSocketServer$SocketSendThread.run(PSDebugSocketServer.java:119)

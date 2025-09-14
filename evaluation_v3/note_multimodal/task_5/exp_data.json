@@ -1,0 +1,37 @@
+{
+  "app_activities": [
+    "Splash",
+    "License",
+    "Main",
+    "About",
+    "WidgetConfigure",
+    "ManageBlockedNumbers",
+    "Customization",
+    "Settings",
+    "Contributors",
+    "FAQ"
+  ],
+  "visited_activities": {
+    "Main": 1
+  },
+  "task_results": {},
+  "API_usage": {
+    "gemini-2.0-flash-lite": {
+      "prompt_tokens": 8575,
+      "completion_tokens": 605,
+      "total_tokens": 9180
+    }
+  },
+  "API_response_time": {
+    "gemini-2.0-flash-lite": [
+      1.5789620876312256,
+      0.9213032722473145,
+      1.3617501258850098,
+      0.6390130519866943,
+      1.2918453216552734,
+      0.6777040958404541,
+      1.2720181941986084,
+      0.7196376323699951
+    ]
+  }
+}

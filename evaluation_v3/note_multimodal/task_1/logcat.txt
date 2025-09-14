@@ -1,0 +1,136 @@
+--------- beginning of system
+09-14 22:12:23.406   594   895 E ClipboardService: Denying clipboard access to vn.momo.platform.test, application is not in focus nor is it a system service for user 0
+--------- beginning of main
+09-14 22:12:22.754  3357  3357 I chatty  : uid=10130(vn.momo.platform.test) expire 6 lines
+09-14 22:12:23.762  3357  3357 W Thread-44: type=1400 audit(0.0:82451): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:12:24.363   242   245 E android.system.suspend@1.0-service: Error opening kernel wakelock stats for: wakeup34: Permission denied
+09-14 22:12:24.358   242   242 W Binder:242_2: type=1400 audit(0.0:82452): avc: denied { read } for name="wakeup34" dev="sysfs" ino=19700 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+09-14 22:12:24.366   242   245 E android.system.suspend@1.0-service: Error opening kernel wakelock stats for: wakeup35: Permission denied
+09-14 22:12:24.362   242   242 W Binder:242_2: type=1400 audit(0.0:82453): avc: denied { read } for name="wakeup35" dev="sysfs" ino=19763 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+09-14 22:12:24.489   594   647 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.simplemobiletools.notes.pro/.activities.SplashActivity.Orange bnds=[841,599][1043,917]} from uid 10118
+09-14 22:12:24.491   594   646 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:12:24.491   594   646 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:12:24.492   434   434 I perfetto: ing_service_impl.cc:758 Configured tracing session 8, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+09-14 22:12:24.493   432   432 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=8)
+09-14 22:12:24.547 23200 23466 W System.err: java.net.SocketException: Broken pipe
+09-14 22:12:24.547 23200 23466 W System.err: 	at java.net.SocketOutputStream.socketWrite0(Native Method)
+09-14 22:12:24.548 23200 23466 W System.err: 	at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:117)
+09-14 22:12:24.548 23200 23466 W System.err: 	at java.net.SocketOutputStream.write(SocketOutputStream.java:149)
+09-14 22:12:24.548 23200 23466 W System.err: 	at io.github.privacystreams.utils.PSDebugSocketServer$SocketSendThread.run(PSDebugSocketServer.java:119)
+09-14 22:12:24.548   432   432 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+09-14 22:12:24.553   594   664 I ActivityManager: Start proc 23467:com.simplemobiletools.notes.pro/u0a132 for pre-top-activity {com.simplemobiletools.notes.pro/com.simplemobiletools.notes.pro.activities.SplashActivity.Orange}
+09-14 22:12:24.557 23467 23467 W tools.notes.pr: Unexpected CPU variant for X86 using defaults: x86_64
+09-14 22:12:24.570   413   447 I adbd    : jdwp connection from 23467
+09-14 22:12:24.583   594   647 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.583   594   647 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.583   594   647 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.583   594   647 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.583   594   647 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.583   594   647 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.584   594   647 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.628   594  2683 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:12:24.634   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.636   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9260
+09-14 22:12:24.650   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.652   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9da0
+09-14 22:12:24.657   594   646 I ActivityTaskManager: START u0 {cmp=com.simplemobiletools.notes.pro/.activities.MainActivity} from uid 10132
+09-14 22:12:24.666   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.668   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9260
+09-14 22:12:24.674   594  2683 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (4103367)
+09-14 22:12:24.674   594  2683 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.674   594  2683 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.674   594  2683 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.674   594  2683 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.674   594  2683 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.674   594  2683 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.674   594  2683 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.674   594  2683 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.674   594  2683 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.674   594  2683 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.675   594  2683 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.675   594  2683 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.675   594  2683 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.675   594  2683 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.675   594  2683 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.675   594  2683 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.675   594  2683 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.675   594  2683 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.675   594  2683 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.675   594  2683 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+09-14 22:12:24.683   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.685   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9da0
+09-14 22:12:24.700   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.701   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9260
+09-14 22:12:24.716   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.718   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9da0
+09-14 22:12:24.734   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.736   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9260
+09-14 22:12:24.750   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.752   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9da0
+09-14 22:12:24.766   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.768   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9260
+09-14 22:12:24.783   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.784   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9da0
+09-14 22:12:24.800   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.802   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9260
+09-14 22:12:24.806  3357  3357 W Thread-44: type=1400 audit(0.0:82454): avc: denied { read } for name="modules" dev="proc" ino=4026532070 scontext=u:r:untrusted_app:s0:c130,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=vn.momo.platform.test
+09-14 22:12:24.814   200   200 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device manifest.
+09-14 22:12:24.815 23467 23495 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+09-14 22:12:24.818   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.834   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9da0
+09-14 22:12:24.835   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.839   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9260
+09-14 22:12:24.850   200   200 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+09-14 22:12:24.850   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.850 23467 23495 I Gralloc4: mapper 4.x is not supported
+09-14 22:12:24.852   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9da0
+09-14 22:12:24.866   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.873   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9260
+09-14 22:12:24.883   342   342 W EmuHWC2 : validate: layer 70 CompositionType 1, fallback
+09-14 22:12:24.888   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9da0
+09-14 22:12:24.895   390   402 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10132 pid=23467
+09-14 22:12:24.898   594   662 I ActivityTaskManager: Displayed com.simplemobiletools.notes.pro/.activities.MainActivity: +405ms
+09-14 22:12:24.900   342   342 W EmuHWC2 : validate: layer 71 CompositionType 1, fallback
+09-14 22:12:24.904   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9260
+09-14 22:12:24.916   342   342 W EmuHWC2 : validate: layer 71 CompositionType 1, fallback
+09-14 22:12:24.919   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9da0
+09-14 22:12:24.933   342   342 W EmuHWC2 : validate: layer 71 CompositionType 1, fallback
+09-14 22:12:24.934   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9260
+09-14 22:12:24.945 23518 23520 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:12:24.949   342   342 W EmuHWC2 : validate: layer 71 CompositionType 1, fallback
+09-14 22:12:24.951   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9da0
+09-14 22:12:24.968   342   342 W EmuHWC2 : validate: layer 71 CompositionType 1, fallback
+09-14 22:12:24.970   342   342 W EmuHWC2 : No layers, exit, buffer 0x70b67efc9260
+09-14 22:12:24.985 23523 23525 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:12:25.061 23530 23534 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:12:25.066   390   390 E Layer   : [Surface(name=Task=1)/@0xafb6a80 - animation-leash#0] No local sync point found
+09-14 22:12:25.066   390   390 E Layer   : [Surface(name=Task=10)/@0x1e0aaef - animation-leash#0] No local sync point found
+09-14 22:12:25.114   200   200 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device manifest.
+09-14 22:12:25.114 23200 23258 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+09-14 22:12:25.142   200   200 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+09-14 22:12:25.143 23200 23258 I Gralloc4: mapper 4.x is not supported
+09-14 22:12:25.167 23544 23546 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+--------- beginning of kernel
+09-14 22:12:25.313 23567 23570 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:12:25.459 23582 23584 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+09-14 22:12:25.607 23592 23592 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+09-14 22:12:25.607 23592 23592 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+09-14 22:12:25.607 23592 23592 I AndroidRuntime: Using default boot image
+09-14 22:12:25.607 23592 23592 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+09-14 22:12:25.607 23592 23592 I AndroidRuntime: Leaving lock profiling enabled
+09-14 22:12:25.607 23592 23592 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+09-14 22:12:25.610 23592 23592 I app_process: Core platform API reporting enabled, enforcing=false
+09-14 22:12:25.602 23592 23592 W app_process: type=1400 audit(0.0:82455): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=60 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
