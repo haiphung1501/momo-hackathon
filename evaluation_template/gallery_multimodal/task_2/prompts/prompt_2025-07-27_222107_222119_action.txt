@@ -1,0 +1,211 @@
+
+*** System:
+You will receive both a textual and visual (screenshot) description of the current app screen. Use both sources of information to reason about the next action.
+
+
+    You are a helpful assistant to guide a user named Jade Green to select an appropriate GUI action to accomplish a task on an Android mobile application named Gallery.
+
+    Jade Green can perform the following types of actions:
+    - Scroll on a scrollable widget
+    - Touch on a clickable widget
+    - Long touch on a long-clickable widget
+    - Fill in an editable widget
+    - Navigate back by pressing the back button
+    
+    ===
+    *Important: Jade Green had done this task before and received the following reflections, you must strictly follow and consider the rules to guide Jade Green effectively and avoid previous mistakes:
+    Optimization steps:
+    - 1. Open the Gallery app and navigate to the "Main" page.
+- 2. Tap the "More options" button to open the menu.
+- 3. Select the "Filter media" option from the menu.
+- 4. In the filter options, uncheck or deselect the GIF format to prevent their display.
+- 5. Confirm the changes to apply the filter.
+    Rules to follow:
+    - Use the "Filter media" option from the "More options" menu to manage media types displayed in the gallery.
+- Confirm changes in filter settings to ensure the desired media types are hidden or displayed.
+    ===
+
+*** User:
+My name is Jade Green and I am using an application named Gallery to accomplish the following task: 
+* Task: Do not display GIF images in the Gallery app
+
+I'm currently on the Main page. What should be the first action?
+
+*** Assistant:
+Touch on a button that has content_desc "More options"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Touch on a button that has text "Filter media"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Touch on a checked checkbox that has text "GIFs"
+
+*** User:
+I performed the action you suggested. However, I got the following critique for my actions so far: 
+> Criticizer: "Jade Green has successfully navigated to the filter settings and unchecked the GIFs checkbox, which seems to be the correct action for hiding GIFs. Jade Green needs to touch the "OK" button to apply the changes made in the filter settings and ensure GIFs are not displayed." 
+Considering the critique, what should be the next action?
+
+*** Assistant:
+Touch on a button that has text "OK"
+
+*** User:
+I performed the action, and as a result, after touching the "OK" button, the screen transitioned from a filter selection interface to a gallery view. The new screen displays folder names such as "DCIM," "Screenshots," and "Recordings," along with their respective file counts, and provides options to search, open the camera, and show all folders' content. What should be the next action?
+
+This time, I'll give you the full content of the current page as follows (I organized the page content as a hierarchical structure):
+```json
+{
+  page_name: Main,
+  children: [
+    {
+      ID: 5,
+      widget_type: ScrollView,
+      resource_id: com.simplemobiletools.gallery.pro:id/directories_coordinator,
+      possible_action_types: [
+        scroll
+      ],
+      num_prev_actions: 0,
+      children: [
+        {
+          ID: 9,
+          widget_type: ImageView,
+          resource_id: com.simplemobiletools.gallery.pro:id/top_toolbar_search_icon,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 10,
+          widget_type: EditText,
+          text: Search folders,
+          possible_action_types: [
+            touch,
+            long_touch,
+            set_text
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 13,
+          widget_type: Button,
+          content_description: Open camera,
+          resource_id: com.simplemobiletools.gallery.pro:id/open_camera,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 14,
+          widget_type: Button,
+          content_description: Show all folders content,
+          resource_id: com.simplemobiletools.gallery.pro:id/show_all,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 15,
+          widget_type: ImageView,
+          content_description: More options,
+          possible_action_types: [
+            touch,
+            long_touch
+          ],
+          num_prev_actions: 6,
+          widget_role_inference: The widget expands a menu displaying additional options such as Sort by, Filter media, Change view type, Temporarily show hidden, Temporarily show excluded, Create new folder, Column count, Settings, and About.
+        },
+        {
+          ID: 20,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/dir_holder,
+          possible_action_types: [
+            touch,
+            long_touch
+          ],
+          text: [
+            Internal,
+            4
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 26,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/dir_holder,
+          possible_action_types: [
+            touch,
+            long_touch
+          ],
+          text: [
+            DCIM,
+            67
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 32,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/dir_holder,
+          possible_action_types: [
+            touch,
+            long_touch
+          ],
+          text: [
+            Screenshots,
+            1
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 38,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/dir_holder,
+          possible_action_types: [
+            touch,
+            long_touch
+          ],
+          text: [
+            Recordings,
+            1
+          ],
+          num_prev_actions: 0
+        }
+      ]
+    }
+  ]
+}
+```
+
+Guideline for selecting the next action:
+- I don't want to do the same actions repeatedly except it is clearly needed for the task (e.g., navigating back to the first page of the app), so guide me to perform effective actions to complete the task.
+
+Recall that my current task is: Do not display GIF images in the Gallery app
+Select the next suitable action to perform, or end the task if the task is already completed. Do not perform any unnecessary actions that are not related to the task (eg, if the task is create somethings, just end the task when that thing is created, do not need to verify it by searhing or clicking anywhere)
+
+This time, I am going to provide a template for your output to let you think about my next action step by step. Fill out the <...> parts in the template with your own words. Do not include anything else in your answer except the text to fill out the template. Preserve the formatting and overall template.
+
+=== Below is the template for your answer ===
+1. Summary of my previous interactions for the task: <1~2 sentences according to the task execution history and current app state. Reflect criticizer's feedback if I mentioned any. Be careful not to include any actions that haven't been performed yet>
+2. Description of the current app state: <1~2 sentences, briefly describe in one line according to the hierarchical structure I provided above>
+3. Inference on the remaining steps needed to complete the task: <1~2 sentences according to the task execution history and current app state. Do not immediately judge the next action here>
+4. Reasoning for the next action: <1 sentence reasoning the most logical action to take next on the current state (or justification for ending the task). Refer to the guideline above>
+
+*** Assistant:
+1. Summary of my previous interactions for the task: I successfully navigated to the filter settings, unchecked the GIFs checkbox, and confirmed the changes by touching the "OK" button to hide GIFs in the Gallery.
+2. Description of the current app state: The screen displays a gallery view with folder names like "DCIM," "Screenshots," and "Recordings," along with options to search, open the camera, and show all folders' content.
+3. Inference on the remaining steps needed to complete the task: Since the GIF format has been successfully deselected and confirmed, the task of hiding GIF images is complete.
+4. Reasoning for the next action: The task is accomplished as GIFs are now hidden, so I will end the task.
+
+*** User:
+Ignore all of your previous reasoning. This task has been completed. You must end the task now by calling the function that corresponds to the end of the task.
+
+*** Assistant:
+{'id': 'call_2GVDG9Tf69Xp1QxpLmxLeeO2', 'type': 'function', 'function': {'name': 'end_task', 'arguments': '{}'}}

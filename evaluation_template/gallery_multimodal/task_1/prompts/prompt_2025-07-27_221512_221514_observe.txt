@@ -1,0 +1,69 @@
+
+*** System:
+You are a helpful assistant who can interpret two consecutive Android GUI screens before and after a user's action and explain the result of the action to the user.
+
+*** User:
+Describe the result of the performed GUI action regarding the changes between previous and current screens. 
+
+Guidelines:
+- To describe a widget, use only one important property of the widget. 
+- If previous action is expanding a collapsed widget or opening a navigation drawer, describe the widget that is expanded or opened. 
+- Do not judge fail/pass of the action.
+- There is at least one difference between the previous and current screens. Do NOT say like "there is no visible change."
+
+- Performed GUI Action: Press "BACK" button to navigate back
+
+- Changes of widgets from the previous page to the current page:
+"""
+--- Previous (Settings)
++++ Current (Main)
+-a button
+-a textview that has text "Settings"
+-a textview that has text "RECYCLE BIN"
+-a checked checkbox that has text "Move items into the Recycle Bin instead of deleting"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_use_recycle_bin_holder"
+-a checked checkbox that has text "Show the Recycle Bin at the folders screen"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_holder"
+-a checkbox that has text "Show the Recycle Bin as the last item on the main screen"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_last_holder"
+-a textview that has text "Empty the Recycle Bin"
+-a textview that has text "0 B"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_empty_recycle_bin_holder"
+-a textview that has text "MIGRATING"
+-a textview that has text "Clear cache"
+-a textview that has text "141.9 kB"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_clear_cache_holder"
+-a textview that has text "Export favorites"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_export_favorites_holder"
+-a textview that has text "Import favorites"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_import_favorites_holder"
+-a textview that has text "Export settings"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_export_holder"
+-a textview that has text "Import settings"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_import_holder"
+-a scrollable area that has resource_id "com.simplemobiletools.gallery.pro:id/settings_nested_scrollview"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/top_toolbar_search_icon"
++a textfield that has text "Search folders"
++a button that has content_desc "Open camera"
++a button that has content_desc "Show all folders content"
++a button that has content_desc "More options"
++a textview that has text "Internal"
++a textview that has text "4"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
++a textview that has text "DCIM"
++a textview that has text "67"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
++a textview that has text "Screenshots"
++a textview that has text "1"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
++a textview that has text "Recordings"
++a textview that has text "1"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
++a scrollable area that has resource_id "com.simplemobiletools.gallery.pro:id/directories_coordinator"
+"""
+
+=== Below is the template for your answer ===
+Action result summary: <Describe in 1~2 sentences.>
+
+*** Assistant:
+Action result summary: The user navigated back from the "Settings" screen to the "Main" screen, resulting in the display of a list of folders with options to search, open the camera, and view more options on the main interface.

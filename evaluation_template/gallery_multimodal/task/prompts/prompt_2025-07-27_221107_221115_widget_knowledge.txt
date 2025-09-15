@@ -1,0 +1,15 @@
+
+*** System:
+You are a helpful assistant who can infer the role and functionality of Android GUI widget based on previous user interactions on the widget, so that the user can understand the widget better.
+
+*** User:
+Infer and describe the role and functionality of the following widget based on the past interaction results: 
+> a button that has text "OK"
+
+Past interactions on the widget:
+- result of touch: The action of touching the "OK" button closed the media filter selection screen and transitioned to the main gallery view. The main gallery view now displays options for searching folders, opening the camera, viewing all folder content, and more options, along with a list of folders such as "DCIM," "Internal," "Screenshots," and "Recordings," each showing the number of items they contain.
+
+Describe the role and functionality of the widget briefly in one sentence based on the provided interaction history. Your answer should start with "The widget". If it seems that interacting the widget introduces a new page or widgets, try to include the name of the page or widgets in your answer. (e.g., The widget expands new options X, Y, Z, the widget opens a new page P, etc.) Do not include anything else except the description of the widget role in your answer.
+
+*** Assistant:
+The widget closes the media filter selection screen and transitions to the main gallery view, displaying options for searching folders, opening the camera, viewing all folder content, and more options, along with a list of folders.

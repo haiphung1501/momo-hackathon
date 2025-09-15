@@ -1,0 +1,2 @@
+2025-07-27 22:17:28: [INITIAL_KNOWLEDGE] Jade Green started the Gallery app
+2025-07-27 22:17:32: [TASK] Jade Green planned a new task: Do not display GIF images in the Gallery app

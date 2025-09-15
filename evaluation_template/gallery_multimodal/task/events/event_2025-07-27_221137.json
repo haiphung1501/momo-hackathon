@@ -1,0 +1,35 @@
+{
+  "tag": "2025-07-27_221137",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "ID": 21,
+      "view_str": "ceffedaf027d2d0cb0a2f0f3061cc35e",
+      "widget_type": "Button",
+      "class": "android.widget.Button",
+      "text": "OK",
+      "resource_id": "android:id/button1",
+      "possible_action_types": [
+        "touch"
+      ],
+      "bounds": [
+        [
+          843,
+          1517
+        ],
+        [
+          1019,
+          1649
+        ]
+      ]
+    }
+  },
+  "start_state": "ff8020b8afaaea5d09ea04a018af9de8",
+  "stop_state": "f3c5ac7a843e2f4c3783b7744089ebde",
+  "event_str": "TouchEvent(state=ff8020b8afaaea5d09ea04a018af9de8, view=ceffedaf027d2d0cb0a2f0f3061cc35e(MainActivity/Button-OK))",
+  "task": "Do not display GIF images in the Gallery app",
+  "view_image_dir": "../evaluation_v2/gallery_multimodal/task\\views/view_ceffedaf027d2d0cb0a2f0f3061cc35e.png"
+}

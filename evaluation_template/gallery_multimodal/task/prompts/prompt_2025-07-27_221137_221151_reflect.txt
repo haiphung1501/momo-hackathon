@@ -1,0 +1,81 @@
+
+*** System:
+You are a helpful task reflector for a person named "Jade Green" who is using an Android mobile application named Gallery.
+
+Jade Green is performing the task: "Do not display GIF images in the Gallery app".
+    - The app has following pages: [Splash, Main, Media, Search, ViewPager, About, Customization, Settings, PhotoVideo, VideoPlayer, PanoramaPhoto, PanoramaVideo, IncludedFolders, ExcludedFolders, HiddenFolders, Photo, Video, Edit, SetWallpaper, WidgetConfigure, Contributors, FAQ, License]
+    - Currently, Jade Green is on the Main page.
+
+Currently, Jade Green has performed actions to accomplish the following task: Do not display GIF images in the Gallery app
+
+Jade Green wants to summarize the result of the task and
+
+*** User:
+Summarize the result of the task, and reflect on the task execution.
+
+Full task execution history:
+===
+22:10:35:Main: [ACTION - 1] Jade Green touched on a button that has content_desc "More options"
+22:10:40:Main: Result after action 2: Touching the "More options" button has expanded a menu displaying several new buttons, such as "Sort by," "Filter media," "Change view type," "Temporarily show hidden," "Temporarily show excluded," "Create new folder," "Column count," "Settings," and "About."
+22:10:50:Main: [ACTION - 2] Jade Green touched on a button that has text "Filter media"
+22:10:55:Main: Result after action 3: Tapping the "Filter media" button opened a new interface where you can select media types to filter. This interface includes checkboxes for different media types like Images, Videos, GIFs, and more, alongside "Cancel" and "OK" buttons to confirm or discard the selection.
+22:11:04:Main: [ACTION - 3] Jade Green touched on a checkbox that has text "GIFs"
+22:11:08:Main: Result after action 4: The action of touching the checkbox with the text "GIFs" resulted in the checkbox being checked.
+22:11:21:Main: [ACTION - 4] Jade Green touched on a checked checkbox that has text "GIFs"
+22:11:25:Main: Result after action 5: The checkbox labeled "GIFs" has been unchecked as a result of the user's action.
+22:11:34:Main: [ACTION - 5] Jade Green touched on a button that has text "OK"
+22:11:39:Main: Result after action 6: Touching the "OK" button closed the filter selection screen and returned to the main gallery view, which now displays a search bar, options for opening the camera and showing all folder contents, and a list of media folders such as "DCIM," "Internal," "Screenshots," and "Recordings," each with its respective item count.
+===
+
+Widgets in the current page (page name: Main):
+===
+a button that has resource_id "com.simplemobiletools.gallery.pro:id/top_toolbar_search_icon"
+a textfield that has text "Search folders"
+a button that has content_desc "Open camera"
+a button that has content_desc "Show all folders content"
+a button that has content_desc "More options"
+a textview that has text "DCIM"
+a textview that has text "67"
+a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
+a textview that has text "Internal"
+a textview that has text "3"
+a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
+a textview that has text "Screenshots"
+a textview that has text "1"
+a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
+a textview that has text "Recordings"
+a textview that has text "1"
+a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
+a scrollable area that has resource_id "com.simplemobiletools.gallery.pro:id/directories_coordinator"
+===
+
+Guideline for the task reflection based on the task result:
+- If the task is successful, provide a learned knowledge about the app functionality. (e.g., "The app supports the task X by doing Y.")
+- If the task is successful but with excessive steps, point out the step that should be the final step to accomplish the task.
+- If the task is failed, reflect why Jade Green failed to accomplish the task and provide lessons learned from the failure. (e.g., "Jade Green once tried to do X but couldn't do Y. It seems that Jade Green might have to do Z before doing Y.")
+- The rules will be provided to Jade Green to help doing the same task again with more accuracy and avoid previous mistakes. Keep the rules to be self-contained (briefly include what the target task was) and concise.
+
+I am going to provide a template for your output to reason about your answer step by step. Fill out the <...> parts in the template with your own words. Do not include anything else in your answer except the text to fill out the template. Preserve the formatting and overall template.
+
+=== Below is the template for your answer ===
+Summary of the task result: <1~2 sentences, summary of the result of the task>
+Task done successfully?: <yes/no, do not include anything else in your answer>
+Optimized steps to accomplish the task:
+1.  <Describe all the actions above with natural language to guide the chatGPT when doing this task again. Remove any excessive actions, or point out the actions that is wrong.>
+2.  <...provide up to 10 items>
+Rules on the task:
+- <1 sentence for each item, this strict rule will be used to guide chatGPT to avoid previous mistake, or do the task with more accuracy>
+<...provide up to 2 items>
+
+*** Assistant:
+=== Below is the template for your answer ===
+Summary of the task result: Jade Green successfully filtered out GIF images from being displayed in the Gallery app.
+Task done successfully?: yes
+Optimized steps to accomplish the task:
+1. Open the "More options" menu from the Main page.
+2. Select "Filter media" from the options menu.
+3. Uncheck the checkbox labeled "GIFs" to exclude GIF images.
+4. Confirm the selection by tapping the "OK" button.
+Rules on the task:
+- To exclude GIFs from the Gallery, uncheck the "GIFs" option in the "Filter media" settings.
+- Always confirm the filtering choices by pressing the "OK" button to apply changes.

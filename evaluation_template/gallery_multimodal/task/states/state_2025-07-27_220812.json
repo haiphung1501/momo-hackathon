@@ -1,0 +1,5354 @@
+{
+  "tag": "2025-07-27_220812",
+  "state_str": "838ca0e7a8e6727a0491a08d4e6995db",
+  "state_str_content_free": "ba6aabf460a8b42193cab8ce2e044da9",
+  "foreground_activity": "com.simplemobiletools.gallery.pro/.activities.SettingsActivity",
+  "activity_stack": [
+    "com.simplemobiletools.gallery.pro/.activities.SettingsActivity",
+    "com.simplemobiletools.gallery.pro/.activities.MainActivity"
+  ],
+  "background_services": [
+    "com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl",
+    "android.ext.services/.notification.Assistant",
+    "com.android.systemui/.keyguard.KeyguardService",
+    "com.android.bluetooth/.btservice.AdapterService",
+    "com.android.systemui/.ImageWallpaper",
+    "com.android.phone/com.android.internal.telephony.CellularNetworkService",
+    "com.android.bluetooth/.gatt.GattService",
+    "io.github.ylimit.droidbotapp/.DroidBotIME",
+    "com.android.bluetooth/.pbap.BluetoothPbapService",
+    "com.android.networkstack/com.android.server.NetworkStackService",
+    "com.android.bluetooth/.a2dp.A2dpService",
+    "com.android.cellbroadcastservice/.DefaultCellBroadcastService",
+    "io.github.ylimit.droidbotapp/io.github.privacystreams.accessibility.PSAccessibilityService",
+    "com.android.systemui/.SystemUIService",
+    "com.android.se/.SecureElementService",
+    "com.android.bluetooth/.hid.HidDeviceService",
+    "android.ext.services/com.android.textclassifier.DefaultTextClassifierService",
+    "com.android.server.telecom/.components.BluetoothPhoneService",
+    "com.android.systemui/.dump.SystemUIAuxiliaryDumpService",
+    "com.android.stk/.StkAppService",
+    "com.android.networkstack.tethering/.TetheringService",
+    "com.android.phone/com.android.internal.telephony.dataconnection.CellularDataService",
+    "com.android.service.ims/.RcsService",
+    "com.android.server.telecom/.components.TelecomService",
+    "com.android.launcher3/com.android.quickstep.TouchInteractionService",
+    "com.android.bluetooth/.hfp.HeadsetService",
+    "com.android.emulator.multidisplay/.MultiDisplayService",
+    "com.android.phone/.vvm.RemoteVvmTaskManager",
+    "com.android.location.fused/.FusedLocationService",
+    "com.android.ons/.OpportunisticNetworkService",
+    "com.android.inputmethod.latin/.spellcheck.AndroidSpellCheckerService",
+    "com.android.bluetooth/.map.BluetoothMapService",
+    "com.android.phone/com.android.services.telephony.sip.components.TelephonySipService",
+    "com.android.phone/.TelephonyDebugService",
+    "com.android.bluetooth/.hid.HidHostService",
+    "com.android.bluetooth/.opp.BluetoothOppService",
+    "com.android.bluetooth/.pan.PanService",
+    "com.android.bluetooth/.avrcp.AvrcpTargetService",
+    "android.ext.services/.autofill.InlineSuggestionRenderServiceImpl"
+  ],
+  "width": 1080,
+  "height": 2220,
+  "views": [
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 3,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        1,
+        136,
+        137
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": -1,
+      "temp_id": 0,
+      "size": "1080*2220",
+      "signature": "[class]android.widget.FrameLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "4f260f6a9e08905cda278c2bb032ee71",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]None"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        2
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 0,
+      "temp_id": 1,
+      "size": "1080*2220",
+      "signature": "[class]android.widget.LinearLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "231ac1198338ec324b9f764a04ad5423",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]None"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        3
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 1,
+      "temp_id": 2,
+      "size": "1080*2220",
+      "signature": "[class]android.widget.FrameLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "1264d109499365412ca420a645d7b3d2",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]None"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        4
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/action_bar_root",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 2,
+      "temp_id": 3,
+      "size": "1080*2220",
+      "signature": "[class]android.widget.FrameLayout[resource_id]com.simplemobiletools.gallery.pro:id/action_bar_root[text]None[enabled,,]",
+      "view_str": "2e03af5be530e42ba1973eb3395648d9",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]com.simplemobiletools.gallery.pro:id/action_bar_root"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        5
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "android:id/content",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 3,
+      "temp_id": 4,
+      "size": "1080*2220",
+      "signature": "[class]android.widget.FrameLayout[resource_id]android:id/content[text]None[enabled,,]",
+      "view_str": "191c55948eb6093eb6386d24a48a047d",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]android:id/content"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        6,
+        10
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          66
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_coordinator",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 4,
+      "temp_id": 5,
+      "size": "1080*2154",
+      "signature": "[class]android.view.ViewGroup[resource_id]com.simplemobiletools.gallery.pro:id/settings_coordinator[text]None[enabled,,]",
+      "view_str": "5ccc688fd3beaea41bb076f7a7780f4b",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]com.simplemobiletools.gallery.pro:id/settings_coordinator"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 3,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        7,
+        8,
+        9
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          66
+        ],
+        [
+          1080,
+          242
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_toolbar",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 5,
+      "temp_id": 6,
+      "size": "1080*176",
+      "signature": "[class]android.view.ViewGroup[resource_id]com.simplemobiletools.gallery.pro:id/settings_toolbar[text]None[enabled,,]",
+      "view_str": "ff39d378b7f937b204d59383269c1d64",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]com.simplemobiletools.gallery.pro:id/settings_toolbar"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          77
+        ],
+        [
+          154,
+          231
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageButton",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 6,
+      "temp_id": 7,
+      "size": "154*154",
+      "signature": "[class]android.widget.ImageButton[resource_id]None[text]None[enabled,,]",
+      "view_str": "74abae21879d712309e3b89aece69b17",
+      "content_free_signature": "[class]android.widget.ImageButton[resource_id]None"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          165,
+          115
+        ],
+        [
+          377,
+          193
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Settings",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 6,
+      "temp_id": 8,
+      "size": "212*78",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]Settings[enabled,,]",
+      "view_str": "5d095175ed5d64c0ee20c265eec0e5db",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1080,
+          77
+        ],
+        [
+          1080,
+          231
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "androidx.appcompat.widget.LinearLayoutCompat",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 6,
+      "temp_id": 9,
+      "size": "0*154",
+      "signature": "[class]androidx.appcompat.widget.LinearLayoutCompat[resource_id]None[text]None[enabled,,]",
+      "view_str": "bd12b62ca4000a45e45b8d01dd77ed84",
+      "content_free_signature": "[class]androidx.appcompat.widget.LinearLayoutCompat[resource_id]None"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        11
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          242
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_nested_scrollview",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ScrollView",
+      "scrollable": true,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 5,
+      "temp_id": 10,
+      "size": "1080*1978",
+      "signature": "[class]android.widget.ScrollView[resource_id]com.simplemobiletools.gallery.pro:id/settings_nested_scrollview[text]None[enabled,,]",
+      "view_str": "9735d697d09fd10e883f5ad7286c1e63",
+      "content_free_signature": "[class]android.widget.ScrollView[resource_id]com.simplemobiletools.gallery.pro:id/settings_nested_scrollview"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 72,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        12,
+        13,
+        15,
+        16,
+        17,
+        19,
+        22,
+        24,
+        26,
+        28,
+        30,
+        31,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        43,
+        44,
+        46,
+        48,
+        51,
+        52,
+        53,
+        55,
+        57,
+        58,
+        59,
+        61,
+        63,
+        65,
+        67,
+        69,
+        71,
+        73,
+        76,
+        77,
+        78,
+        80,
+        82,
+        84,
+        86,
+        87,
+        88,
+        90,
+        91,
+        92,
+        94,
+        96,
+        98,
+        99,
+        100,
+        102,
+        104,
+        106,
+        107,
+        108,
+        110,
+        112,
+        113,
+        114,
+        116,
+        118,
+        120,
+        123,
+        124,
+        125,
+        128,
+        130,
+        132,
+        134
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          242
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 10,
+      "temp_id": 11,
+      "size": "1080*1978",
+      "signature": "[class]android.widget.LinearLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_holder[text]None[enabled,,]",
+      "view_str": "4e6460efc1ee98c6780c2155c4252d67",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          242
+        ],
+        [
+          1080,
+          383
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_color_customization_section_label",
+      "checked": false,
+      "text": "COLOR CUSTOMIZATION",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 12,
+      "size": "1019*141",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_color_customization_section_label[text]COLOR CUSTOMIZATION[enabled,,]",
+      "view_str": "7d3aaf138ca53a7bcf24b5c62b2404e7",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_color_customization_section_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        14
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          383
+        ],
+        [
+          1080,
+          546
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_color_customization_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 13,
+      "size": "1080*163",
+      "signature": "[class]android.view.ViewGroup[resource_id]com.simplemobiletools.gallery.pro:id/settings_color_customization_holder[text]None[enabled,,]",
+      "view_str": "0a3783cde188ba499d7e597d65cc4f05",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]com.simplemobiletools.gallery.pro:id/settings_color_customization_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          438
+        ],
+        [
+          362,
+          491
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_color_customization_label",
+      "checked": false,
+      "text": "Customize colors",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 13,
+      "temp_id": 14,
+      "size": "301*53",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_color_customization_label[text]Customize colors[enabled,,]",
+      "view_str": "600b1400679783bac13f2af33975d94c",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_color_customization_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          546
+        ],
+        [
+          1080,
+          548
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_color_customization_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 15,
+      "size": "1080*2",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_color_customization_divider[text]None[enabled,,]",
+      "view_str": "5adc452a962050f10128d16aa8e3b273",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_color_customization_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          548
+        ],
+        [
+          1080,
+          689
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_general_settings_label",
+      "checked": false,
+      "text": "GENERAL",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 16,
+      "size": "1019*141",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_general_settings_label[text]GENERAL[enabled,,]",
+      "view_str": "daed274841761171277627028dcd4bb8",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_general_settings_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        18
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          689
+        ],
+        [
+          1080,
+          852
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_change_date_time_format_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 17,
+      "size": "1080*163",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_change_date_time_format_holder[text]None[enabled,,]",
+      "view_str": "751334640c048c971fff0f3ef4f280fb",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_change_date_time_format_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          744
+        ],
+        [
+          569,
+          797
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_change_date_time_format",
+      "checked": false,
+      "text": "Change date and time format",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 17,
+      "temp_id": 18,
+      "size": "508*53",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_change_date_time_format[text]Change date and time format[enabled,,]",
+      "view_str": "76fb8e8eea1e1bedc23eed49563788e0",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_change_date_time_format"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        20,
+        21
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          852
+        ],
+        [
+          1080,
+          1046
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_file_loading_priority_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 19,
+      "size": "1080*194",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_loading_priority_holder[text]None[enabled,,]",
+      "view_str": "6b7a7cbcec2cb34f62015fc68a041874",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_loading_priority_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          896
+        ],
+        [
+          388,
+          949
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_file_loading_priority_label",
+      "checked": false,
+      "text": "File loading priority",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 19,
+      "temp_id": 20,
+      "size": "327*53",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_loading_priority_label[text]File loading priority[enabled,,]",
+      "view_str": "9330643dc088c8de2ef1c1c4e858e637",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_loading_priority_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          949
+        ],
+        [
+          1019,
+          1002
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_file_loading_priority",
+      "checked": false,
+      "text": "Speed",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 19,
+      "temp_id": 21,
+      "size": "958*53",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_loading_priority[text]Speed[enabled,,]",
+      "view_str": "96bbadc8976fc06229e5669f1e0e7fb8",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_loading_priority"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        23
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          1046
+        ],
+        [
+          1080,
+          1209
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_manage_included_folders_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 22,
+      "size": "1080*163",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_included_folders_holder[text]None[enabled,,]",
+      "view_str": "69f5a9d9ade610e740da33e0a64f1425",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_included_folders_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          1101
+        ],
+        [
+          490,
+          1154
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_manage_included_folders",
+      "checked": false,
+      "text": "Manage included folders",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 23,
+      "size": "429*53",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_included_folders[text]Manage included folders[enabled,,]",
+      "view_str": "97abbee33f76afec6b57c50c43524940",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_included_folders"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        25
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          1209
+        ],
+        [
+          1080,
+          1372
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_manage_excluded_folders_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 24,
+      "size": "1080*163",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_excluded_folders_holder[text]None[enabled,,]",
+      "view_str": "3c0b0c3cde03b2857be440b277923357",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_excluded_folders_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          1264
+        ],
+        [
+          499,
+          1317
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_manage_excluded_folders",
+      "checked": false,
+      "text": "Manage excluded folders",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 24,
+      "temp_id": 25,
+      "size": "438*53",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_excluded_folders[text]Manage excluded folders[enabled,,]",
+      "view_str": "8a19648ddcc65d1d4c0db0f9e7bfed34",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_excluded_folders"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        27
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          1372
+        ],
+        [
+          1080,
+          1548
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_hidden_items_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 26,
+      "size": "1080*176",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_hidden_items_holder[text]None[enabled,,]",
+      "view_str": "25dba8d0826b2cf6977cf1d2917b2c01",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_hidden_items_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          1394
+        ],
+        [
+          1019,
+          1526
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_hidden_items",
+      "checked": false,
+      "text": "Show hidden items",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 26,
+      "temp_id": 27,
+      "size": "958*132",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_hidden_items[text]Show hidden items[enabled,,]",
+      "view_str": "3de9c3c4b063e06e795a56ae9be1a799",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_hidden_items"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        29
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          1548
+        ],
+        [
+          1080,
+          1724
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_search_all_files_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 28,
+      "size": "1080*176",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_search_all_files_holder[text]None[enabled,,]",
+      "view_str": "3c537935f0f34980bb1d6845f61d90ac",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_search_all_files_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          1570
+        ],
+        [
+          1019,
+          1702
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_search_all_files",
+      "checked": false,
+      "text": "Search all files instead of folders on the main screen",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 28,
+      "temp_id": 29,
+      "size": "958*132",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_search_all_files[text]None[enabled,,]",
+      "view_str": "5f385af6ac89f6e7636a34df310a3539",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_search_all_files"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          1724
+        ],
+        [
+          1080,
+          1726
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_general_settings_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 30,
+      "size": "1080*2",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_general_settings_divider[text]None[enabled,,]",
+      "view_str": "a02eaa6702adfe4573b48da35406f0b5",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_general_settings_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          1726
+        ],
+        [
+          1080,
+          1867
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_videos_label",
+      "checked": false,
+      "text": "VIDEOS",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 31,
+      "size": "1019*141",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_videos_label[text]VIDEOS[enabled,,]",
+      "view_str": "ddf5ef3bb42fdf1a53d9baa8968669db",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_videos_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        33
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          1867
+        ],
+        [
+          1080,
+          2043
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_autoplay_videos_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 32,
+      "size": "1080*176",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_autoplay_videos_holder[text]None[enabled,,]",
+      "view_str": "bf066d2049776d63b2ccb19b64c3f0d1",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_autoplay_videos_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          1889
+        ],
+        [
+          1019,
+          2021
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_autoplay_videos",
+      "checked": false,
+      "text": "Play videos automatically",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 32,
+      "temp_id": 33,
+      "size": "958*132",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_autoplay_videos[text]Play videos automatically[enabled,,]",
+      "view_str": "edecad342250e50a7537d72de2ca1a9d",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_autoplay_videos"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        35
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          2043
+        ],
+        [
+          1080,
+          2219
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_remember_last_video_position_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 34,
+      "size": "1080*176",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_remember_last_video_position_holder[text]None[enabled,,]",
+      "view_str": "e1850a338f494b1c40295c4fe33e1a25",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_remember_last_video_position_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": true,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          2065
+        ],
+        [
+          1019,
+          2197
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_remember_last_video_position",
+      "checked": false,
+      "text": "Remember last video playback position",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 34,
+      "temp_id": 35,
+      "size": "958*132",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_remember_last_video_position[text]Remember last video playback position[enabled,,]",
+      "view_str": "3533c7201365f94785280c3863b0f10e",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_remember_last_video_position"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        37
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          2219
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_loop_videos_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 36,
+      "size": "1080*1",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_loop_videos_holder[text]None[enabled,,]",
+      "view_str": "e3430746bab55b581812b4c8f31e4ec1",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_loop_videos_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          2241
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_loop_videos",
+      "checked": false,
+      "text": "Loop videos",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 36,
+      "temp_id": 37,
+      "size": "958*-21",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_loop_videos[text]Loop videos[enabled,,]",
+      "view_str": "23e843a625d11993c3326e7e9a1116d0",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_loop_videos"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        39
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          2395
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_open_videos_on_separate_screen_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 38,
+      "size": "1080*-175",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_open_videos_on_separate_screen_holder[text]None[enabled,,]",
+      "view_str": "1790f7fcdb6960f92e54925cd7e55c92",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_open_videos_on_separate_screen_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          2417
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_open_videos_on_separate_screen",
+      "checked": false,
+      "text": "Always open videos on a separate screen with new horizontal gestures",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 38,
+      "temp_id": 39,
+      "size": "958*-197",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_open_videos_on_separate_screen[text]None[enabled,,]",
+      "view_str": "86c5c1953ba3b07d3111840d45b2ca40",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_open_videos_on_separate_screen"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        41
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          2571
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_video_gestures_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 40,
+      "size": "1080*-351",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_video_gestures_holder[text]None[enabled,,]",
+      "view_str": "273fa121eca038826c42beb9f649f3a0",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_video_gestures_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          2593
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_video_gestures",
+      "checked": true,
+      "text": "Allow controlling video volume and brightness with vertical gestures",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 40,
+      "temp_id": 41,
+      "size": "958*-373",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_video_gestures[text]None[enabled,checked,]",
+      "view_str": "b42715bf7f609a8bacf7781e3b26e14c",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_video_gestures"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          2747
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_videos_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 42,
+      "size": "1080*-527",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_videos_divider[text]None[enabled,,]",
+      "view_str": "ef4d12d01eb95f81e8970bed0c171a81",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_videos_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          2749
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_thumbnails_label",
+      "checked": false,
+      "text": "THUMBNAILS",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 43,
+      "size": "1019*-529",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_thumbnails_label[text]THUMBNAILS[enabled,,]",
+      "view_str": "dd3008004b6589f6fe653f755d50aacc",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_thumbnails_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        45
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          2890
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_crop_thumbnails_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 44,
+      "size": "1080*-670",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_crop_thumbnails_holder[text]None[enabled,,]",
+      "view_str": "f0a00f02e54b13dbdc905e2352cbe66a",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_crop_thumbnails_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          2912
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_crop_thumbnails",
+      "checked": true,
+      "text": "Crop thumbnails into squares",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 44,
+      "temp_id": 45,
+      "size": "958*-692",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_crop_thumbnails[text]Crop thumbnails into squares[enabled,checked,]",
+      "view_str": "4abf541f0f1059bbd6f123c9fe76f0ec",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_crop_thumbnails"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        47
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          3066
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_file_thumbnail_style_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 46,
+      "size": "1080*-846",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_thumbnail_style_holder[text]None[enabled,,]",
+      "view_str": "9c4c0be0df9e98988e5cdc32b5a3b1df",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_thumbnail_style_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          3121
+        ],
+        [
+          396,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_file_thumbnail_style_label",
+      "checked": false,
+      "text": "File thumbnail style",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 46,
+      "temp_id": 47,
+      "size": "335*-901",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_thumbnail_style_label[text]File thumbnail style[enabled,,]",
+      "view_str": "9dc3bf99520a28b0df0585049737cb8a",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_thumbnail_style_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        49,
+        50
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          3229
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_folder_thumbnail_style_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 48,
+      "size": "1080*-1009",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_folder_thumbnail_style_holder[text]None[enabled,,]",
+      "view_str": "17ffaa6d559645d88eaa3c931ad321a3",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_folder_thumbnail_style_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          3273
+        ],
+        [
+          444,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_folder_thumbnail_style_label",
+      "checked": false,
+      "text": "Folder thumbnail style",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 48,
+      "temp_id": 49,
+      "size": "383*-1053",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_folder_thumbnail_style_label[text]Folder thumbnail style[enabled,,]",
+      "view_str": "e477b8b546eb6efc1ac7001e4b3286f5",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_folder_thumbnail_style_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          3326
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_folder_thumbnail_style",
+      "checked": false,
+      "text": "Square",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 48,
+      "temp_id": 50,
+      "size": "958*-1106",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_folder_thumbnail_style[text]Square[enabled,,]",
+      "view_str": "6128e78d563880f3f01289edda81521f",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_folder_thumbnail_style"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          3423
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_thumbnails_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 51,
+      "size": "1080*-1203",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_thumbnails_divider[text]None[enabled,,]",
+      "view_str": "5fc132ee3a1a51292b7b036ddd8c2fac",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_thumbnails_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          3425
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_scrolling_label",
+      "checked": false,
+      "text": "SCROLLING",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 52,
+      "size": "1019*-1205",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_scrolling_label[text]SCROLLING[enabled,,]",
+      "view_str": "10e09937afe3a2d6ab43e2e716ecb4e7",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_scrolling_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        54
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          3566
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_scroll_horizontally_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 53,
+      "size": "1080*-1346",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_scroll_horizontally_holder[text]None[enabled,,]",
+      "view_str": "34016fcc6d7ec1bbb98c1219fe631210",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_scroll_horizontally_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          3588
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_scroll_horizontally",
+      "checked": false,
+      "text": "Scroll thumbnails horizontally",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 53,
+      "temp_id": 54,
+      "size": "958*-1368",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_scroll_horizontally[text]Scroll thumbnails horizontally[enabled,,]",
+      "view_str": "226c82fbfb0312d9f55b767646c3fe57",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_scroll_horizontally"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        56
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          3742
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_enable_pull_to_refresh_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 55,
+      "size": "1080*-1522",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_enable_pull_to_refresh_holder[text]None[enabled,,]",
+      "view_str": "cc8099c0ba7854ca016bbd4ab0eb5ba1",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_enable_pull_to_refresh_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          3764
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_enable_pull_to_refresh",
+      "checked": true,
+      "text": "Enable pull-to-refresh from the top",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 55,
+      "temp_id": 56,
+      "size": "958*-1544",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_enable_pull_to_refresh[text]Enable pull-to-refresh from the top[enabled,checked,]",
+      "view_str": "06f648d8bdc9d42649c63a735d20a817",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_enable_pull_to_refresh"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          3918
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_scrolling_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 57,
+      "size": "1080*-1698",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_scrolling_divider[text]None[enabled,,]",
+      "view_str": "6db0a2459aeb0ad6a1f7ad9f4bff484e",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_scrolling_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          3920
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_fullscreen_media_label",
+      "checked": false,
+      "text": "FULLSCREEN MEDIA",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 58,
+      "size": "1019*-1700",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_fullscreen_media_label[text]FULLSCREEN MEDIA[enabled,,]",
+      "view_str": "fc821b69ae4ab25d819962d032179684",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_fullscreen_media_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        60
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          4061
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_max_brightness_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 59,
+      "size": "1080*-1841",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_max_brightness_holder[text]None[enabled,,]",
+      "view_str": "913edba9f96ada9e05b952c12cfc900e",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_max_brightness_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          4083
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_max_brightness",
+      "checked": false,
+      "text": "Max brightness when viewing fullscreen media",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 59,
+      "temp_id": 60,
+      "size": "958*-1863",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_max_brightness[text]Max brightness when viewing fullscreen media[enabled,,]",
+      "view_str": "04db0c41fe50537954d1bbb6c8ae58cd",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_max_brightness"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        62
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          4237
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_black_background_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 61,
+      "size": "1080*-2017",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_black_background_holder[text]None[enabled,,]",
+      "view_str": "0d763c90aeab7b9c7d6409e768809153",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_black_background_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          4259
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_black_background",
+      "checked": false,
+      "text": "Black background at fullscreen media",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 61,
+      "temp_id": 62,
+      "size": "958*-2039",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_black_background[text]Black background at fullscreen media[enabled,,]",
+      "view_str": "2cf3832f76713227373e8c0aa8f22c4f",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_black_background"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        64
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          4413
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_hide_system_ui_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 63,
+      "size": "1080*-2193",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_hide_system_ui_holder[text]None[enabled,,]",
+      "view_str": "6eb80d6ba04ab92cdabdd65f7292854e",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_hide_system_ui_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          4435
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_hide_system_ui",
+      "checked": false,
+      "text": "Automatically hide system UI at fullscreen media",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 63,
+      "temp_id": 64,
+      "size": "958*-2215",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_hide_system_ui[text]Automatically hide system UI at fullscreen media[enabled,,]",
+      "view_str": "5fd3396b8636cc4b64f58505215cf25e",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_hide_system_ui"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        66
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          4589
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_instant_change_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 65,
+      "size": "1080*-2369",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_instant_change_holder[text]None[enabled,,]",
+      "view_str": "44b48fe0ae6d2bf2a7eb372689e0b783",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_instant_change_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          4611
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_instant_change",
+      "checked": false,
+      "text": "Allow instantly changing media by clicking on screen sides",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 65,
+      "temp_id": 66,
+      "size": "958*-2391",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_instant_change[text]None[enabled,,]",
+      "view_str": "c15ec7b26c4a9e38f6063da47304f973",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_instant_change"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        68
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          4765
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_photo_gestures_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 67,
+      "size": "1080*-2545",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_photo_gestures_holder[text]None[enabled,,]",
+      "view_str": "ae6aae19b11e1f5b815b21dcf0b0f9ef",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_photo_gestures_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          4787
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_photo_gestures",
+      "checked": false,
+      "text": "Allow controlling photo brightness with vertical gestures",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 67,
+      "temp_id": 68,
+      "size": "958*-2567",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_photo_gestures[text]None[enabled,,]",
+      "view_str": "721ed0575440742817c76bb8f21afbc7",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_photo_gestures"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        70
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          4941
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_down_gesture_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 69,
+      "size": "1080*-2721",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_down_gesture_holder[text]None[enabled,,]",
+      "view_str": "90c84a3e15eb38853edfaf3980922750",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_down_gesture_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          4963
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_down_gesture",
+      "checked": true,
+      "text": "Allow closing the fullscreen view with a down gesture",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 69,
+      "temp_id": 70,
+      "size": "958*-2743",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_down_gesture[text]None[enabled,checked,]",
+      "view_str": "ea19de44baf2cfac60b6ed4cff0956d5",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_down_gesture"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        72
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          5117
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_notch_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 71,
+      "size": "1080*-2897",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_notch_holder[text]None[enabled,,]",
+      "view_str": "cbb496216c96952049caf0f8fad7a629",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_notch_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          5139
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_notch",
+      "checked": true,
+      "text": "Show a notch if available",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 71,
+      "temp_id": 72,
+      "size": "958*-2919",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_notch[text]Show a notch if available[enabled,checked,]",
+      "view_str": "983cd6b0bcc0021e8edc7c3583c6af05",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_notch"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        74,
+        75
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          5293
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_screen_rotation_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 73,
+      "size": "1080*-3073",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_screen_rotation_holder[text]None[enabled,,]",
+      "view_str": "dbd03849225b9767345caf9f1a5dd9ac",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_screen_rotation_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          5337
+        ],
+        [
+          523,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_screen_rotation_label",
+      "checked": false,
+      "text": "Rotate fullscreen media by",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 73,
+      "temp_id": 74,
+      "size": "462*-3117",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_screen_rotation_label[text]Rotate fullscreen media by[enabled,,]",
+      "view_str": "067ad91de05a789f1768ffdeda83800d",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_screen_rotation_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          5390
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_screen_rotation",
+      "checked": false,
+      "text": "System setting",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 73,
+      "temp_id": 75,
+      "size": "958*-3170",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_screen_rotation[text]System setting[enabled,,]",
+      "view_str": "643538c7ce2e5e902c150222c4dc5244",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_screen_rotation"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          5487
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_fullscreen_media_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 76,
+      "size": "1080*-3267",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_fullscreen_media_divider[text]None[enabled,,]",
+      "view_str": "8353d7da3c5da73fc00193202457df02",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_fullscreen_media_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          5489
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_deep_zoomable_images_label",
+      "checked": false,
+      "text": "DEEP ZOOMABLE IMAGES",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 77,
+      "size": "1019*-3269",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_deep_zoomable_images_label[text]DEEP ZOOMABLE IMAGES[enabled,,]",
+      "view_str": "544f5aca8d58cffd71d04610dc9e7c8f",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_deep_zoomable_images_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        79
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          5630
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_zooming_images_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 78,
+      "size": "1080*-3410",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_zooming_images_holder[text]None[enabled,,]",
+      "view_str": "acb3472a6b01a37e11dd57b7144de76c",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_zooming_images_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          5652
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_zooming_images",
+      "checked": true,
+      "text": "Allow deep zooming images",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 78,
+      "temp_id": 79,
+      "size": "958*-3432",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_zooming_images[text]Allow deep zooming images[enabled,checked,]",
+      "view_str": "ba1f91ab26ecbdebd2a7fac08ac62f0e",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_zooming_images"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        81
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          5806
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_rotating_with_gestures_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 80,
+      "size": "1080*-3586",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_rotating_with_gestures_holder[text]None[enabled,,]",
+      "view_str": "52061c44ad2c594646b2c33dd4fcb512",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_rotating_with_gestures_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          5828
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_rotating_with_gestures",
+      "checked": true,
+      "text": "Allow rotating images with gestures",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 80,
+      "temp_id": 81,
+      "size": "958*-3608",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_rotating_with_gestures[text]Allow rotating images with gestures[enabled,checked,]",
+      "view_str": "5b83957528581babc4e41ce6f6a27010",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_rotating_with_gestures"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        83
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          5982
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_highest_quality_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 82,
+      "size": "1080*-3762",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_highest_quality_holder[text]None[enabled,,]",
+      "view_str": "1ab57e9e6b048a0bdd23f10a9d7f9188",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_highest_quality_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          6004
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_highest_quality",
+      "checked": false,
+      "text": "Show images in the highest possible quality",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 82,
+      "temp_id": 83,
+      "size": "958*-3784",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_highest_quality[text]Show images in the highest possible quality[enabled,,]",
+      "view_str": "16473ca116b760243d9397bf1477e5d9",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_highest_quality"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        85
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          6158
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_one_to_one_zoom_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 84,
+      "size": "1080*-3938",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_one_to_one_zoom_holder[text]None[enabled,,]",
+      "view_str": "b3109528ac9d65d78716c0b2b3593ea4",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_one_to_one_zoom_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          6180
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_allow_one_to_one_zoom",
+      "checked": false,
+      "text": "Allow 1:1 zooming in with two double taps",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 84,
+      "temp_id": 85,
+      "size": "958*-3960",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_one_to_one_zoom[text]Allow 1:1 zooming in with two double taps[enabled,,]",
+      "view_str": "a34286ee3f9acf0f439254eb7e35419e",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_allow_one_to_one_zoom"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          6334
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_deep_zoomable_images_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 86,
+      "size": "1080*-4114",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_deep_zoomable_images_divider[text]None[enabled,,]",
+      "view_str": "306ed154c34145c6e0cacfc8687188b4",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_deep_zoomable_images_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          6336
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_extended_details_label",
+      "checked": false,
+      "text": "EXTENDED DETAILS",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 87,
+      "size": "1019*-4116",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_extended_details_label[text]EXTENDED DETAILS[enabled,,]",
+      "view_str": "23ae4ef0d503754bade0918f71cddce1",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_extended_details_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        89
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          6477
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_extended_details_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 88,
+      "size": "1080*-4257",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_extended_details_holder[text]None[enabled,,]",
+      "view_str": "822165087393f85542324ff31cfa8b97",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_extended_details_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          6499
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_extended_details",
+      "checked": false,
+      "text": "Show extended details over fullscreen media",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 88,
+      "temp_id": 89,
+      "size": "958*-4279",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_extended_details[text]Show extended details over fullscreen media[enabled,,]",
+      "view_str": "35cf43373d7b334cac408841905c4e4b",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_extended_details"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          6653
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_extended_details_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 90,
+      "size": "1080*-4433",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_extended_details_divider[text]None[enabled,,]",
+      "view_str": "9cce35adb0bef2edc70c9efb0f01c92f",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_extended_details_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          6655
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_security_label",
+      "checked": false,
+      "text": "SECURITY",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 91,
+      "size": "1019*-4435",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_security_label[text]SECURITY[enabled,,]",
+      "view_str": "1622d6410aae1e18a08be064632bcd0f",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_security_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        93
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          6796
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_app_password_protection_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 92,
+      "size": "1080*-4576",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_app_password_protection_holder[text]None[enabled,,]",
+      "view_str": "3e1bbef4d24cb33169f9b069ef0b1983",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_app_password_protection_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          6818
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_app_password_protection",
+      "checked": false,
+      "text": "Password protect the whole application",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 92,
+      "temp_id": 93,
+      "size": "958*-4598",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_app_password_protection[text]Password protect the whole application[enabled,,]",
+      "view_str": "9d273a25093a5fd1c309e525fdf0f7ea",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_app_password_protection"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        95
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          6972
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_hidden_item_password_protection_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 94,
+      "size": "1080*-4752",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_hidden_item_password_protection_holder[text]None[enabled,,]",
+      "view_str": "054ac01f360a070ae7c628179918b917",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_hidden_item_password_protection_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          6994
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_hidden_item_password_protection",
+      "checked": false,
+      "text": "Password protect hidden item visibility",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 94,
+      "temp_id": 95,
+      "size": "958*-4774",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_hidden_item_password_protection[text]Password protect hidden item visibility[enabled,,]",
+      "view_str": "7e3f80023dbcccd01b7d2f469f7664d3",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_hidden_item_password_protection"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        97
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          7148
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_file_deletion_password_protection_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 96,
+      "size": "1080*-4928",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_deletion_password_protection_holder[text]None[enabled,,]",
+      "view_str": "2d0c38d996ac01e23c233ea95745995a",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_deletion_password_protection_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          7170
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_file_deletion_password_protection",
+      "checked": false,
+      "text": "Password protect file deletion and moving",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 96,
+      "temp_id": 97,
+      "size": "958*-4950",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_deletion_password_protection[text]Password protect file deletion and moving[enabled,,]",
+      "view_str": "499b0330ac3260d7e6bffb46cd8776d8",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_deletion_password_protection"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          7324
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_security_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 98,
+      "size": "1080*-5104",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_security_divider[text]None[enabled,,]",
+      "view_str": "a39902e7a62c1e70942506a0ad21cbe1",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_security_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          7326
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_file_operations_label",
+      "checked": false,
+      "text": "FILE OPERATIONS",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 99,
+      "size": "1019*-5106",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_operations_label[text]FILE OPERATIONS[enabled,,]",
+      "view_str": "3ca91bc69a6de66c45bfa6d4cf1921b8",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_operations_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        101
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          7467
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_delete_empty_folders_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 100,
+      "size": "1080*-5247",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_delete_empty_folders_holder[text]None[enabled,,]",
+      "view_str": "15991bdb52461d33248ede342940be08",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_delete_empty_folders_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          7489
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_delete_empty_folders",
+      "checked": false,
+      "text": "Delete empty folders after deleting their content",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 100,
+      "temp_id": 101,
+      "size": "958*-5269",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_delete_empty_folders[text]Delete empty folders after deleting their content[enabled,,]",
+      "view_str": "ebc01bcc272a99c5cfa18c28f09526d4",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_delete_empty_folders"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        103
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          7643
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_keep_last_modified_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 102,
+      "size": "1080*-5423",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_keep_last_modified_holder[text]None[enabled,,]",
+      "view_str": "83805ac27fefd4e21bcb773834b90d9b",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_keep_last_modified_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          7665
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_keep_last_modified",
+      "checked": true,
+      "text": "Keep old last-modified value at file operations",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 102,
+      "temp_id": 103,
+      "size": "958*-5445",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_keep_last_modified[text]Keep old last-modified value at file operations[enabled,checked,]",
+      "view_str": "511c2c68c415c874ae79d113cab361ad",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_keep_last_modified"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        105
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          7819
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_skip_delete_confirmation_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 104,
+      "size": "1080*-5599",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_skip_delete_confirmation_holder[text]None[enabled,,]",
+      "view_str": "9a7fc7b0bafbbeaaa1a02edf6ab1781f",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_skip_delete_confirmation_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          7841
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_skip_delete_confirmation",
+      "checked": false,
+      "text": "Always skip delete confirmation dialog",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 104,
+      "temp_id": 105,
+      "size": "958*-5621",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_skip_delete_confirmation[text]Always skip delete confirmation dialog[enabled,,]",
+      "view_str": "54d8c399b7169bad757d5a4f85ef9061",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_skip_delete_confirmation"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          7995
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_file_operations_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 106,
+      "size": "1080*-5775",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_operations_divider[text]None[enabled,,]",
+      "view_str": "1d04a7671a76f0fdf6dd23e555a00100",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_file_operations_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          7997
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_bottom_actions_label",
+      "checked": false,
+      "text": "BOTTOM ACTIONS",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 107,
+      "size": "1019*-5777",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_bottom_actions_label[text]BOTTOM ACTIONS[enabled,,]",
+      "view_str": "19b585807e616d2672da536f6cbd9fe9",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_bottom_actions_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        109
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          8138
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_bottom_actions_checkbox_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 108,
+      "size": "1080*-5918",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_bottom_actions_checkbox_holder[text]None[enabled,,]",
+      "view_str": "03dab9065c16a3d5f02ad4510f7b9545",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_bottom_actions_checkbox_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          8160
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_bottom_actions_checkbox",
+      "checked": true,
+      "text": "Show some action buttons at the bottom of the screen",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 108,
+      "temp_id": 109,
+      "size": "958*-5940",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_bottom_actions_checkbox[text]None[enabled,checked,]",
+      "view_str": "d806e430aa78775926360eab1f367537",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_bottom_actions_checkbox"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        111
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          8314
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_manage_bottom_actions_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 110,
+      "size": "1080*-6094",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_bottom_actions_holder[text]None[enabled,,]",
+      "view_str": "ab4049641cc27bda587947a6d16b8f85",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_bottom_actions_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          8369
+        ],
+        [
+          594,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_manage_bottom_actions",
+      "checked": false,
+      "text": "Manage visible bottom actions",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 110,
+      "temp_id": 111,
+      "size": "533*-6149",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_bottom_actions[text]Manage visible bottom actions[enabled,,]",
+      "view_str": "83c241a35bcfd0d0509b0cc7d7638c14",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_manage_bottom_actions"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          8477
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_bottom_actions_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 112,
+      "size": "1080*-6257",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_bottom_actions_divider[text]None[enabled,,]",
+      "view_str": "22391483d2dc30bceaf745de12021ca8",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_bottom_actions_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          8479
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_recycle_bin_label",
+      "checked": false,
+      "text": "RECYCLE BIN",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 113,
+      "size": "1019*-6259",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_recycle_bin_label[text]RECYCLE BIN[enabled,,]",
+      "view_str": "9819aafc451e24d60e6cb4bdc034410f",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_recycle_bin_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        115
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          8620
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_use_recycle_bin_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 114,
+      "size": "1080*-6400",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_use_recycle_bin_holder[text]None[enabled,,]",
+      "view_str": "1f13107dfc092f941e6202247582ad5b",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_use_recycle_bin_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          8642
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_use_recycle_bin",
+      "checked": true,
+      "text": "Move items into the Recycle Bin instead of deleting",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 114,
+      "temp_id": 115,
+      "size": "958*-6422",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_use_recycle_bin[text]None[enabled,checked,]",
+      "view_str": "7b7510cfa5a88af11bc981e004baeba1",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_use_recycle_bin"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        117
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          8796
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 116,
+      "size": "1080*-6576",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_holder[text]None[enabled,,]",
+      "view_str": "46cd2fc3ef00eb511454a2bf19effc1d",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          8818
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin",
+      "checked": true,
+      "text": "Show the Recycle Bin at the folders screen",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 116,
+      "temp_id": 117,
+      "size": "958*-6598",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin[text]Show the Recycle Bin at the folders screen[enabled,checked,]",
+      "view_str": "154b004e98174f375e4d0ba00b6f2c3a",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        119
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          8972
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_last_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 118,
+      "size": "1080*-6752",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_last_holder[text]None[enabled,,]",
+      "view_str": "60349e1ee2748539f9cbb069172451d7",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_last_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": true,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          8994
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_last",
+      "checked": false,
+      "text": "Show the Recycle Bin as the last item on the main screen",
+      "class": "android.widget.CheckBox",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 118,
+      "temp_id": 119,
+      "size": "958*-6774",
+      "signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_last[text]None[enabled,,]",
+      "view_str": "a091096ad1cd41009054faada2b4f50e",
+      "content_free_signature": "[class]android.widget.CheckBox[resource_id]com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_last"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        121,
+        122
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          9148
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_empty_recycle_bin_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 120,
+      "size": "1080*-6928",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_empty_recycle_bin_holder[text]None[enabled,,]",
+      "view_str": "d629ed23a04ad18bda2ae3dade4c1c44",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_empty_recycle_bin_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          9192
+        ],
+        [
+          443,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_empty_recycle_bin_label",
+      "checked": false,
+      "text": "Empty the Recycle Bin",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 120,
+      "temp_id": 121,
+      "size": "382*-6972",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_empty_recycle_bin_label[text]Empty the Recycle Bin[enabled,,]",
+      "view_str": "e95ddeb95123bb43033e405951f93ec9",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_empty_recycle_bin_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          9245
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_empty_recycle_bin_size",
+      "checked": false,
+      "text": "0 B",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 120,
+      "temp_id": 122,
+      "size": "958*-7025",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_empty_recycle_bin_size[text]0 B[enabled,,]",
+      "view_str": "bdf6b2e13665b529c685757a57948c1f",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_empty_recycle_bin_size"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          9342
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_recycle_bin_divider",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 123,
+      "size": "1080*-7122",
+      "signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_recycle_bin_divider[text]None[enabled,,]",
+      "view_str": "a527fff4c7141c6f407bbd119e17cf9a",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.simplemobiletools.gallery.pro:id/settings_recycle_bin_divider"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          9344
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_migrating_label",
+      "checked": false,
+      "text": "MIGRATING",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 124,
+      "size": "1019*-7124",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_migrating_label[text]MIGRATING[enabled,,]",
+      "view_str": "d2f60ec947b7a9cc30b78ba464530333",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_migrating_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        126,
+        127
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          9485
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_clear_cache_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 125,
+      "size": "1080*-7265",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_clear_cache_holder[text]None[enabled,,]",
+      "view_str": "857e7af51d9f3c53157341be0016519b",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_clear_cache_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          9529
+        ],
+        [
+          263,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_clear_cache_label",
+      "checked": false,
+      "text": "Clear cache",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 125,
+      "temp_id": 126,
+      "size": "202*-7309",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_clear_cache_label[text]Clear cache[enabled,,]",
+      "view_str": "7648ea42139ca3c22429b9aaa479fa86",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_clear_cache_label"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          9582
+        ],
+        [
+          1019,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_clear_cache_size",
+      "checked": false,
+      "text": "141.9 kB",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 125,
+      "temp_id": 127,
+      "size": "958*-7362",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_clear_cache_size[text]141.9 kB[enabled,,]",
+      "view_str": "5e2e7a78eede81567a5971ac35db640a",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_clear_cache_size"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        129
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          9679
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_export_favorites_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 128,
+      "size": "1080*-7459",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_export_favorites_holder[text]None[enabled,,]",
+      "view_str": "84eabd5c31e2a5620ccfded8cef0d613",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_export_favorites_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          9734
+        ],
+        [
+          335,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_export_favorites",
+      "checked": false,
+      "text": "Export favorites",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 128,
+      "temp_id": 129,
+      "size": "274*-7514",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_export_favorites[text]Export favorites[enabled,,]",
+      "view_str": "6ea4cdface1fc67386ffa1e6aa538303",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_export_favorites"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        131
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          9842
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_import_favorites_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 130,
+      "size": "1080*-7622",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_import_favorites_holder[text]None[enabled,,]",
+      "view_str": "5d2c4a02a41492bc0d7af4669722ab50",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_import_favorites_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          9897
+        ],
+        [
+          339,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_import_favorites",
+      "checked": false,
+      "text": "Import favorites",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 130,
+      "temp_id": 131,
+      "size": "278*-7677",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_import_favorites[text]Import favorites[enabled,,]",
+      "view_str": "e0b02bd2a59cc9f1aa953e6ad4b79c51",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_import_favorites"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        133
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          10005
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_export_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 132,
+      "size": "1080*-7785",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_export_holder[text]None[enabled,,]",
+      "view_str": "4e2435f21c1c2ddbb84b2ea8bc01e357",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_export_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          10060
+        ],
+        [
+          323,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_export",
+      "checked": false,
+      "text": "Export settings",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 132,
+      "temp_id": 133,
+      "size": "262*-7840",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_export[text]Export settings[enabled,,]",
+      "view_str": "76a129fbe7f5cb3b886ce33a2cb29346",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_export"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        135
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          10168
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_import_holder",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 134,
+      "size": "1080*-7948",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_import_holder[text]None[enabled,,]",
+      "view_str": "70fe181635c1453e5ae78bf307869678",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.simplemobiletools.gallery.pro:id/settings_import_holder"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          61,
+          10223
+        ],
+        [
+          327,
+          2220
+        ]
+      ],
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_import",
+      "checked": false,
+      "text": "Import settings",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 134,
+      "temp_id": 135,
+      "size": "266*-8003",
+      "signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_import[text]Import settings[enabled,,]",
+      "view_str": "9a28ff2041ca80a75d1aee5d23704cc3",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.simplemobiletools.gallery.pro:id/settings_import"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1080,
+          66
+        ]
+      ],
+      "resource_id": "android:id/statusBarBackground",
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 0,
+      "temp_id": 136,
+      "size": "1080*66",
+      "signature": "[class]android.view.View[resource_id]android:id/statusBarBackground[text]None[enabled,,]",
+      "view_str": "ee98a2648a92640e7d85b4d8abb7a006",
+      "content_free_signature": "[class]android.view.View[resource_id]android:id/statusBarBackground"
+    },
+    {
+      "package": "com.simplemobiletools.gallery.pro",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          2088
+        ],
+        [
+          1080,
+          2220
+        ]
+      ],
+      "resource_id": "android:id/navigationBarBackground",
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 0,
+      "temp_id": 137,
+      "size": "1080*132",
+      "signature": "[class]android.view.View[resource_id]android:id/navigationBarBackground[text]None[enabled,,]",
+      "view_str": "72dd4a6bca34877ca128d5db5efd6d9e",
+      "content_free_signature": "[class]android.view.View[resource_id]android:id/navigationBarBackground"
+    }
+  ]
+}

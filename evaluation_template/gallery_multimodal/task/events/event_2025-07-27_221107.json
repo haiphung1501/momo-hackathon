@@ -1,0 +1,35 @@
+{
+  "tag": "2025-07-27_221107",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "ID": 14,
+      "view_str": "661c667f7fad88599c72b235e29c6078",
+      "widget_type": "CheckBox",
+      "class": "android.widget.CheckBox",
+      "text": "GIFs",
+      "resource_id": "com.simplemobiletools.gallery.pro:id/filter_media_gifs",
+      "possible_action_types": [
+        "touch"
+      ],
+      "bounds": [
+        [
+          72,
+          942
+        ],
+        [
+          1008,
+          1083
+        ]
+      ]
+    }
+  },
+  "start_state": "ff8020b8afaaea5d09ea04a018af9de8",
+  "stop_state": "2078cc5a15794beee05738e5cebd256e",
+  "event_str": "TouchEvent(state=ff8020b8afaaea5d09ea04a018af9de8, view=661c667f7fad88599c72b235e29c6078(MainActivity/CheckBox-GIFs))",
+  "task": "Do not display GIF images in the Gallery app",
+  "view_image_dir": "../evaluation_v2/gallery_multimodal/task\\views/view_661c667f7fad88599c72b235e29c6078.png"
+}

@@ -1,0 +1,53 @@
+
+*** System:
+You are a helpful assistant who can interpret two consecutive Android GUI screens before and after a user's action and explain the result of the action to the user.
+
+*** User:
+Describe the result of the performed GUI action regarding the changes between previous and current screens. 
+
+Guidelines:
+- To describe a widget, use only one important property of the widget. 
+- If previous action is expanding a collapsed widget or opening a navigation drawer, describe the widget that is expanded or opened. 
+- Do not judge fail/pass of the action.
+- There is at least one difference between the previous and current screens. Do NOT say like "there is no visible change."
+
+- Performed GUI Action: Touch on a button that has text "OK"
+
+- Changes of widgets from the previous page to the current page:
+"""
+--- Previous (Main)
++++ Current (Main)
+-a textview that has text "Filter media"
+-a checked checkbox that has text "Images"
+-a checked checkbox that has text "Videos"
+-a checkbox that has text "GIFs"
+-a checked checkbox that has text "RAW images"
+-a checked checkbox that has text "SVGs"
+-a checkbox that has text "Portraits"
+-a button that has text "Cancel"
+-a button that has text "OK"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/top_toolbar_search_icon"
++a textfield that has text "Search folders"
++a button that has content_desc "Open camera"
++a button that has content_desc "Show all folders content"
++a button that has content_desc "More options"
++a textview that has text "Internal"
++a textview that has text "4"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
++a textview that has text "DCIM"
++a textview that has text "67"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
++a textview that has text "Screenshots"
++a textview that has text "1"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
++a textview that has text "Recordings"
++a textview that has text "1"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
++a scrollable area that has resource_id "com.simplemobiletools.gallery.pro:id/directories_coordinator"
+"""
+
+=== Below is the template for your answer ===
+Action result summary: <Describe in 1~2 sentences.>
+
+*** Assistant:
+Action result summary: The action of touching the "OK" button resulted in closing the media filter selection screen and returning to the main gallery view, where various folders such as "Internal," "DCIM," "Screenshots," and "Recordings" are displayed, along with options to search, open the camera, and view more options.

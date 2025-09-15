@@ -1,0 +1,60 @@
+
+*** System:
+You are a helpful assistant who can interpret two consecutive Android GUI screens before and after a user's action and explain the result of the action to the user.
+
+*** User:
+Describe the result of the performed GUI action regarding the changes between previous and current screens. 
+
+Guidelines:
+- To describe a widget, use only one important property of the widget. 
+- If previous action is expanding a collapsed widget or opening a navigation drawer, describe the widget that is expanded or opened. 
+- Do not judge fail/pass of the action.
+- There is at least one difference between the previous and current screens. Do NOT say like "there is no visible change."
+
+- Performed GUI Action: Touch on a button that has text "Settings"
+
+- Changes of widgets from the previous page to the current page:
+"""
+--- Previous (Main)
++++ Current (Settings)
+-a button that has text "Sort by"
+-a button that has text "Filter media"
+-a button that has text "Change view type"
+-a button that has text "Temporarily show hidden"
+-a button that has text "Temporarily show excluded"
+-a button that has text "Create new folder"
+-a button that has text "Column count"
+-a button that has text "Settings"
+-a button that has text "About"
++a button
++a textview that has text "Settings"
++a textview that has text "COLOR CUSTOMIZATION"
++a textview that has text "Customize colors"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_color_customization_holder"
++a textview that has text "GENERAL"
++a textview that has text "Change date and time format"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_change_date_time_format_holder"
++a textview that has text "File loading priority"
++a textview that has text "Speed"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_file_loading_priority_holder"
++a textview that has text "Manage included folders"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_manage_included_folders_holder"
++a textview that has text "Manage excluded folders"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_manage_excluded_folders_holder"
++a checkbox that has text "Show hidden items"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_show_hidden_items_holder"
++a checkbox that has text "Search all files instead of folders on the main screen"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_search_all_files_holder"
++a textview that has text "VIDEOS"
++a checkbox that has text "Play videos automatically"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_autoplay_videos_holder"
++a checkbox that has text "Remember last video playback position"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_remember_last_video_position_holder"
++a scrollable area that has resource_id "com.simplemobiletools.gallery.pro:id/settings_nested_scrollview"
+"""
+
+=== Below is the template for your answer ===
+Action result summary: <Describe in 1~2 sentences.>
+
+*** Assistant:
+Action result summary: Touching the "Settings" button navigated from the main screen to the settings screen, where various options and configurations related to color customization, general settings, file management, and video playback are displayed in a scrollable area.

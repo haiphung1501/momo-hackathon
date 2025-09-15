@@ -1,0 +1,13 @@
+{
+  "tag": "2025-07-27_220921",
+  "event": {
+    "event_type": "key",
+    "log_lines": null,
+    "name": "BACK"
+  },
+  "start_state": "838ca0e7a8e6727a0491a08d4e6995db",
+  "stop_state": "f3c5ac7a843e2f4c3783b7744089ebde",
+  "event_str": "KeyEvent(state=838ca0e7a8e6727a0491a08d4e6995db, name=BACK)",
+  "task": "Do not display GIF images in the Gallery app",
+  "view_image_dir": null
+}

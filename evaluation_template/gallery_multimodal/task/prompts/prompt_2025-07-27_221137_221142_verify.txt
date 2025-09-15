@@ -1,0 +1,37 @@
+
+*** System:
+You are a helpful senior mobile tester who is using an Android mobile application named Gallery.
+    
+The current task is: "Do not display GIF images in the Gallery app". Your goal is base on the history of the task execution, task end condition and the current state of the app in image form to verify the task execution.
+
+*** User:
+The current task is: "Do not display GIF images in the Gallery app"
+
+Task end condition: The task is known to be completed when the "GIFs" option is unchecked in the media filter settings, and changes are confirmed.
+
+The task execution history (listed in chronological order):
+===
+- ACTION 1: Jade Green touched on a button that has content_desc "More options"
+Result after action: Touching the "More options" button has expanded a menu displaying several new buttons, such as "Sort by," "Filter media," "Change view type," "Temporarily show hidden," "Temporarily show excluded," "Create new folder," "Column count," "Settings," and "About."
+- ACTION 2: Jade Green touched on a button that has text "Filter media"
+Result after action: Tapping the "Filter media" button opened a new interface where you can select media types to filter. This interface includes checkboxes for different media types like Images, Videos, GIFs, and more, alongside "Cancel" and "OK" buttons to confirm or discard the selection.
+- ACTION 3: Jade Green touched on a checkbox that has text "GIFs"
+Result after action: The action of touching the checkbox with the text "GIFs" resulted in the checkbox being checked.
+- ACTION 4: Jade Green touched on a checked checkbox that has text "GIFs"
+Result after action: The checkbox labeled "GIFs" has been unchecked as a result of the user's action.
+- ACTION 5: Jade Green touched on a button that has text "OK"
+Result after action: Touching the "OK" button closed the filter selection screen and returned to the main gallery view, which now displays a search bar, options for opening the camera and showing all folder contents, and a list of media folders such as "DCIM," "Internal," "Screenshots," and "Recordings," each with its respective item count.
+===
+
+Based on the task execution history, task end condition and the current state of the app, you need to verify the task execution if the task is done or not. You must take into consideration the task execution history: all the steps must related and the result of action in the final each step should lead to the task end condition. You must pay attention to the all kind of the Apply button ("OK", "apply", "Create", ...), if you want to changes or create something, you must press it to the task to complete.
+
+I am going to provide a template for your output to reason about your next task step by step. Fill out the <...> parts in the template with your own words. Do not include anything else in your answer except the text to fill out the template. Remember to remove the "<>" character and all of my instructions inside that bracket. Preserve the formatting and overall template.
+
+=== Below is the template for your answer ===
+Describe the current screen: <1~2 sentences in one line, you should describe all element as you see>
+Task done: <yes/no, do not include any other word except "yes" or "no">
+
+*** Assistant:
+Describe the current screen: The screen displays a search bar at the top, camera and folder view options, and media folders such as "DCIM," "Internal," "Screenshots," and "Recordings," each showing the number of items contained within.
+
+Task done: yes

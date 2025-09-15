@@ -1,0 +1,74 @@
+
+*** System:
+You are a helpful assistant who can interpret two consecutive Android GUI screens before and after a user's action and explain the result of the action to the user.
+
+*** User:
+Describe the result of the performed GUI action regarding the changes between previous and current screens. 
+
+Guidelines:
+- To describe a widget, use only one important property of the widget. 
+- If previous action is expanding a collapsed widget or opening a navigation drawer, describe the widget that is expanded or opened. 
+- Do not judge fail/pass of the action.
+- There is at least one difference between the previous and current screens. Do NOT say like "there is no visible change."
+
+- Performed GUI Action: Scroll up on a scrollable area that has text "FULLSCREEN MEDIA, Max brightness when viewing fullscreen media, Black background at fullscreen media[...and more]"
+
+- Changes of widgets from the previous page to the current page:
+"""
+--- Previous (Settings)
++++ Current (Settings)
+ a button
+ a textview that has text "Settings"
+-a textview that has text "FULLSCREEN MEDIA"
+-a checkbox that has text "Max brightness when viewing fullscreen media"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_max_brightness_holder"
+-a checkbox that has text "Black background at fullscreen media"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_black_background_holder"
+-a checkbox that has text "Automatically hide system UI at fullscreen media"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_hide_system_ui_holder"
+-a checkbox that has text "Allow instantly changing media by clicking on screen sides"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_instant_change_holder"
+-a checkbox that has text "Allow controlling photo brightness with vertical gestures"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_photo_gestures_holder"
+-a checked checkbox that has text "Allow closing the fullscreen view with a down gesture"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_down_gesture_holder"
+-a checked checkbox that has text "Show a notch if available"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_show_notch_holder"
+-a textview that has text "Rotate fullscreen media by"
+-a textview that has text "System setting"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_screen_rotation_holder"
+-a textview that has text "DEEP ZOOMABLE IMAGES"
+-a checked checkbox that has text "Allow deep zooming images"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_zooming_images_holder"
+-a checked checkbox that has text "Allow rotating images with gestures"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_rotating_with_gestures_holder"
++a textview that has text "VIDEOS"
++a checkbox that has text "Play videos automatically"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_autoplay_videos_holder"
++a checkbox that has text "Remember last video playback position"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_remember_last_video_position_holder"
++a checkbox that has text "Loop videos"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_loop_videos_holder"
++a checkbox that has text "Always open videos on a separate screen with new horizontal gestures"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_open_videos_on_separate_screen_holder"
++a checked checkbox that has text "Allow controlling video volume and brightness with vertical gestures"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_video_gestures_holder"
++a textview that has text "THUMBNAILS"
++a checked checkbox that has text "Crop thumbnails into squares"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_crop_thumbnails_holder"
++a textview that has text "File thumbnail style"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_file_thumbnail_style_holder"
++a textview that has text "Folder thumbnail style"
++a textview that has text "Square"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_folder_thumbnail_style_holder"
++a textview that has text "SCROLLING"
++a checkbox that has text "Scroll thumbnails horizontally"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_scroll_horizontally_holder"
+ a scrollable area that has resource_id "com.simplemobiletools.gallery.pro:id/settings_nested_scrollview"
+"""
+
+=== Below is the template for your answer ===
+Action result summary: <Describe in 1~2 sentences.>
+
+*** Assistant:
+Action result summary: Scrolling up on the scrollable area moved the view from the "FULLSCREEN MEDIA" section to the "VIDEOS" section, revealing settings related to video playback, thumbnails, and scrolling.

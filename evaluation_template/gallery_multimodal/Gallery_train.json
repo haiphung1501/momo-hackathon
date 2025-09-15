@@ -1,0 +1,65 @@
+{
+  "Do not display GIF images in the Gallery app": [
+    {
+      "summary": "Jade Green successfully configured the Gallery app to stop displaying GIF images by unchecking the GIFs option in the media filter settings.",
+      "task_result": "SUCCESS",
+      "optimization": [
+        "1. On the Main page, tap the \"More options\" button to open the menu.",
+        "2. Select \"Filter media\" from the menu to open the media filter options.",
+        "3. Uncheck the \"GIFs\" checkbox to deselect GIF images.",
+        "4. Tap the \"OK\" button to apply the changes and return to the main gallery view."
+      ],
+      "reflections": [
+        "To stop displaying GIF images, uncheck the \"GIFs\" option in the media filter settings.",
+        "Always confirm changes by tapping the \"OK\" button in the filter media interface."
+      ],
+      "history_action": "- ACTION 1: Jade Green touched on a button that has content_desc \"More options\"\n- ACTION 2: Jade Green touched on a button that has text \"Settings\"\n- ACTION 3: Jade Green scrolled down on a scrollable area that has text \"COLOR CUSTOMIZATION, Customize colors, GENERAL[...and more]\"\n- ACTION 4: Jade Green scrolled down on a scrollable area that has text \"Always open videos on a separate screen with new h[...], Allow controlling video volume and brightness with[...], THUMBNAILS[...and more]\"\n- ACTION 5: Jade Green scrolled down on a scrollable area that has text \"Allow instantly changing media by clicking on scre[...], Allow controlling photo brightness with vertical g[...], Allow closing the fullscreen view with a down gest[...][...and more]\"\n- ACTION 6: Jade Green scrolled down on a scrollable area that has text \"Password protect the whole application, Password protect hidden item visibility, Password protect file deletion and moving[...and more]\"\n- ACTION 7: Jade Green pressed \"BACK\" button to navigate back\n- ACTION 8: Jade Green touched on a button that has content_desc \"More options\"\n- ACTION 9: Jade Green touched on a button that has text \"Filter media\"\n- ACTION 10: Jade Green touched on a checked checkbox that has text \"GIFs\"\n- ACTION 11: Jade Green touched on a button that has text \"OK\""
+    },
+    {
+      "summary": "Jade Green successfully filtered out GIF images from being displayed in the Gallery app.",
+      "task_result": "SUCCESS",
+      "optimization": [
+        "1. Open the \"More options\" menu from the Main page.",
+        "2. Select \"Filter media\" from the options menu.",
+        "3. Uncheck the checkbox labeled \"GIFs\" to exclude GIF images.",
+        "4. Confirm the selection by tapping the \"OK\" button."
+      ],
+      "reflections": [
+        "To exclude GIFs from the Gallery, uncheck the \"GIFs\" option in the \"Filter media\" settings.",
+        "Always confirm the filtering choices by pressing the \"OK\" button to apply changes."
+      ],
+      "history_action": "- ACTION 1: Jade Green touched on a button that has content_desc \"More options\"\n- ACTION 2: Jade Green touched on a button that has text \"Filter media\"\n- ACTION 3: Jade Green touched on a checkbox that has text \"GIFs\"\n- ACTION 4: Jade Green touched on a checked checkbox that has text \"GIFs\"\n- ACTION 5: Jade Green touched on a button that has text \"OK\""
+    },
+    {
+      "summary": "Jade Green attempted to stop GIF images from displaying in the Gallery app but did not complete the task successfully. The exploration of settings did not lead to the desired outcome, and the task was abandoned for being too long.",
+      "task_result": "FAILURE",
+      "optimization": [
+        "1. Open the Gallery app and navigate to the \"Main\" page.",
+        "2. Tap the \"More options\" button to open the menu.",
+        "3. Select the \"Filter media\" option from the menu.",
+        "4. In the filter options, uncheck or deselect the GIF format to prevent their display.",
+        "5. Confirm the changes to apply the filter."
+      ],
+      "reflections": [
+        "Use the \"Filter media\" option from the \"More options\" menu to manage media types displayed in the gallery.",
+        "Confirm changes in filter settings to ensure the desired media types are hidden or displayed."
+      ],
+      "history_action": "- ACTION 1: Jade Green touched on a button that has content_desc \"More options\"\n- ACTION 2: Jade Green touched on a button that has text \"Settings\"\n- ACTION 3: Jade Green scrolled down on a scrollable area that has text \"COLOR CUSTOMIZATION, Customize colors, GENERAL[...and more]\"\n- ACTION 4: Jade Green scrolled down on a scrollable area that has text \"Always open videos on a separate screen with new h[...], Allow controlling video volume and brightness with[...], THUMBNAILS[...and more]\"\n- ACTION 5: Jade Green scrolled down on a scrollable area that has text \"Allow instantly changing media by clicking on scre[...], Allow controlling photo brightness with vertical g[...], Allow closing the fullscreen view with a down gest[...][...and more]\"\n- ACTION 6: Jade Green scrolled down on a scrollable area that has text \"Password protect the whole application, Password protect hidden item visibility, Password protect file deletion and moving[...and more]\"\n- ACTION 7: Jade Green scrolled up on a scrollable area that has text \"RECYCLE BIN, Move items into the Recycle Bin instead of deletin[...], Show the Recycle Bin at the folders screen[...and more]\"\n- ACTION 8: Jade Green scrolled up on a scrollable area that has text \"Allow 1:1 zooming in with two double taps, EXTENDED DETAILS, Show extended details over fullscreen media[...and more]\"\n- ACTION 9: Jade Green scrolled up on a scrollable area that has text \"FULLSCREEN MEDIA, Max brightness when viewing fullscreen media, Black background at fullscreen media[...and more]\"\n- ACTION 10: Jade Green pressed \"BACK\" button to navigate back\n- ACTION 11: Jade Green touched on a button that has content_desc \"More options\""
+    },
+    {
+      "summary": "Jade Green successfully configured the Gallery app to not display GIF images by unchecking the GIF option in the media filter settings.",
+      "task_result": "SUCCESS",
+      "optimization": [
+        "1. Open the \"More options\" menu from the Main page.",
+        "2. Select \"Filter media\" to access the media filter settings.",
+        "3. Uncheck the checkbox labeled \"GIFs\" to exclude them from the gallery view.",
+        "4. Confirm the changes by tapping the \"OK\" button to return to the main gallery view."
+      ],
+      "reflections": [
+        "To exclude GIF images from the Gallery app, uncheck the \"GIFs\" option in the media filter settings.",
+        "Always confirm changes by selecting \"OK\" to apply the new filter settings."
+      ],
+      "history_action": "- ACTION 1: Jade Green touched on a button that has content_desc \"More options\"\n- ACTION 2: Jade Green touched on a button that has text \"Filter media\"\n- ACTION 3: Jade Green touched on a checked checkbox that has text \"GIFs\"\n- ACTION 4: Jade Green touched on a button that has text \"OK\""
+    }
+  ]
+}

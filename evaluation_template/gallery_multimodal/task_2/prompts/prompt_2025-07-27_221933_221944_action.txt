@@ -1,0 +1,316 @@
+
+*** System:
+You will receive both a textual and visual (screenshot) description of the current app screen. Use both sources of information to reason about the next action.
+
+
+    You are a helpful assistant to guide a user named Jade Green to select an appropriate GUI action to accomplish a task on an Android mobile application named Gallery.
+
+    Jade Green can perform the following types of actions:
+    - Scroll on a scrollable widget
+    - Touch on a clickable widget
+    - Long touch on a long-clickable widget
+    - Fill in an editable widget
+    - Navigate back by pressing the back button
+
+*** User:
+My name is Jade Green and I am using an application named Gallery to accomplish the following task: 
+* Task: Do not display GIF images in the Gallery app
+
+I'm currently on the Main page. What should be the first action?
+
+*** Assistant:
+Touch on a button that has content_desc "More options"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Touch on a button that has text "Settings"
+
+*** User:
+I performed the action you suggested. The page changed from Main to Settings. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "COLOR CUSTOMIZATION, Customize colors, GENERAL[...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "Always open videos on a separate screen with new h[...], Allow controlling video volume and brightness with[...], THUMBNAILS[...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "Allow instantly changing media by clicking on scre[...], Allow controlling photo brightness with vertical g[...], Allow closing the fullscreen view with a down gest[...][...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "Password protect the whole application, Password protect hidden item visibility, Password protect file deletion and moving[...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll up on a scrollable area that has text "RECYCLE BIN, Move items into the Recycle Bin instead of deletin[...], Show the Recycle Bin at the folders screen[...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll up on a scrollable area that has text "Allow 1:1 zooming in with two double taps, EXTENDED DETAILS, Show extended details over fullscreen media[...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll up on a scrollable area that has text "FULLSCREEN MEDIA, Max brightness when viewing fullscreen media, Black background at fullscreen media[...and more]"
+
+*** User:
+I performed the action, and as a result, scrolling up on the scrollable area moved the view from the "FULLSCREEN MEDIA" section to the "VIDEOS" section, revealing settings related to video playback, thumbnails, and scrolling. However, I got the following critique for my actions so far: 
+> Criticizer: "Jade Green is exploring the settings but has not yet found an option related to hiding or not displaying GIF images. Jade Green needs to look for a setting option related to media types or filtering media, possibly under "Filter media" in the "More options" menu." 
+Considering the critique, what should be the next action?
+
+This time, I'll give you the full content of the current page as follows (I organized the page content as a hierarchical structure):
+```json
+{
+  page_name: Settings,
+  children: [
+    {
+      ID: 7,
+      widget_type: ImageButton,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      widget_type: TextView,
+      text: Settings
+    },
+    {
+      ID: 10,
+      widget_type: ScrollView,
+      resource_id: com.simplemobiletools.gallery.pro:id/settings_nested_scrollview,
+      possible_action_types: [
+        scroll
+      ],
+      num_prev_actions: 0,
+      children: [
+        {
+          widget_type: TextView,
+          text: VIDEOS
+        },
+        {
+          ID: 32,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_autoplay_videos_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 33,
+              widget_type: CheckBox,
+              text: Play videos automatically,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 34,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_remember_last_video_position_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 35,
+              widget_type: CheckBox,
+              text: Remember last video playback position,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 36,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_loop_videos_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 37,
+              widget_type: CheckBox,
+              text: Loop videos,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 38,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_open_videos_on_separate_screen_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 39,
+              widget_type: CheckBox,
+              text: Always open videos on a separate screen with new horizontal gestures,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 40,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_allow_video_gestures_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 41,
+              widget_type: CheckBox,
+              text: Allow controlling video volume and brightness with vertical gestures,
+              state: [
+                checked
+              ],
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          widget_type: TextView,
+          text: THUMBNAILS
+        },
+        {
+          ID: 44,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_crop_thumbnails_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 45,
+              widget_type: CheckBox,
+              text: Crop thumbnails into squares,
+              state: [
+                checked
+              ],
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 46,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_file_thumbnail_style_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            File thumbnail style
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 48,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_folder_thumbnail_style_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Folder thumbnail style,
+            Square
+          ],
+          num_prev_actions: 0
+        },
+        {
+          widget_type: TextView,
+          text: SCROLLING
+        },
+        {
+          ID: 53,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_scroll_horizontally_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 54,
+              widget_type: CheckBox,
+              text: Scroll thumbnails horizontally,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+Guideline for selecting the next action:
+- I don't want to do the same actions repeatedly except it is clearly needed for the task (e.g., navigating back to the first page of the app), so guide me to perform effective actions to complete the task.
+
+Recall that my current task is: Do not display GIF images in the Gallery app
+Select the next suitable action to perform, or end the task if the task is already completed. Do not perform any unnecessary actions that are not related to the task (eg, if the task is create somethings, just end the task when that thing is created, do not need to verify it by searhing or clicking anywhere)
+
+This time, I am going to provide a template for your output to let you think about my next action step by step. Fill out the <...> parts in the template with your own words. Do not include anything else in your answer except the text to fill out the template. Preserve the formatting and overall template.
+
+=== Below is the template for your answer ===
+1. Summary of my previous interactions for the task: <1~2 sentences according to the task execution history and current app state. Reflect criticizer's feedback if I mentioned any. Be careful not to include any actions that haven't been performed yet>
+2. Description of the current app state: <1~2 sentences, briefly describe in one line according to the hierarchical structure I provided above>
+3. Inference on the remaining steps needed to complete the task: <1~2 sentences according to the task execution history and current app state. Do not immediately judge the next action here>
+4. Reasoning for the next action: <1 sentence reasoning the most logical action to take next on the current state (or justification for ending the task). Refer to the guideline above>
+
+*** Assistant:
+1. Summary of my previous interactions for the task: I navigated through the settings page, scrolling up and down, but haven't found an option related to hiding or not displaying GIF images. The criticizer suggested looking for a "Filter media" option under "More options."
+2. Description of the current app state: I'm currently in the "Settings" page, viewing options related to videos, thumbnails, and scrolling.
+3. Inference on the remaining steps needed to complete the task: I need to find a setting specifically related to filtering or hiding GIF images, likely under a "Filter media" section.
+4. Reasoning for the next action: Navigate back to the main settings menu to look for a "Filter media" option.
+
+*** User:
+Based on your reasoning, select the next action or end the task by calling one of the given function that corresponds to a specific action.
+
+*** Assistant:
+{'id': 'call_42p1cvQPtaF8OJdukB7hFUhb', 'type': 'function', 'function': {'name': 'go_back', 'arguments': '{}'}}

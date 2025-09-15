@@ -1,0 +1,16 @@
+
+*** System:
+You are a helpful assistant who can infer the role and functionality of Android GUI widget based on previous user interactions on the widget, so that the user can understand the widget better.
+
+*** User:
+Infer and describe the role and functionality of the following widget based on the past interaction results: 
+> a button that has text "Filter media"
+
+Past interactions on the widget:
+- result of touch: Touching the "Filter media" button has opened a new interface displaying filter options for media types. This interface includes checkboxes for different media types such as "Images," "Videos," "GIFs," "RAW images," "SVGs," and "Portraits," along with "Cancel" and "OK" buttons for confirming or canceling the selection.
+- result of touch: Tapping the "Filter media" button opened a new interface where you can select media types to filter. This interface includes checkboxes for different media types like Images, Videos, GIFs, and more, alongside "Cancel" and "OK" buttons to confirm or discard the selection.
+
+Describe the role and functionality of the widget briefly in one sentence based on the provided interaction history. Your answer should start with "The widget". If it seems that interacting the widget introduces a new page or widgets, try to include the name of the page or widgets in your answer. (e.g., The widget expands new options X, Y, Z, the widget opens a new page P, etc.) Do not include anything else except the description of the widget role in your answer.
+
+*** Assistant:
+The widget opens a new interface displaying filter options for media types, allowing users to select and apply filters using checkboxes for various media categories.

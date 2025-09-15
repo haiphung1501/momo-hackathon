@@ -1,0 +1,156 @@
+{
+  "task": "Do not display GIF images in the Gallery app",
+  "task_end_condition": "The task is known to be completed when GIF images are no longer displayed in the Gallery app.",
+  "working_memory": [
+    {
+      "description": "Touch on a button that has content_desc \"More options\"",
+      "type": "ACTION",
+      "timestamp": "22:17:32",
+      "page": "Main"
+    },
+    {
+      "description": "Touching the button with the content description \"More options\" expanded a menu displaying additional options such as \"Sort by,\" \"Filter media,\" \"Change view type,\" \"Temporarily show hidden,\" \"Temporarily show excluded,\" \"Create new folder,\" \"Column count,\" \"Settings,\" and \"About.\"",
+      "type": "OBSERVATION",
+      "timestamp": "22:17:37",
+      "page": "Main"
+    },
+    {
+      "description": "Touch on a button that has text \"Settings\"",
+      "type": "ACTION",
+      "timestamp": "22:17:45",
+      "page": "Main"
+    },
+    {
+      "description": "Touching the \"Settings\" button navigated from the main screen to the settings screen, where various options and configurations related to color customization, general settings, file management, and video playback are displayed in a scrollable area. (page changed from Main to Settings)",
+      "type": "OBSERVATION",
+      "timestamp": "22:17:51",
+      "page": "Settings"
+    },
+    {
+      "description": "Scroll down on a scrollable area that has text \"COLOR CUSTOMIZATION, Customize colors, GENERAL[...and more]\"",
+      "type": "ACTION",
+      "timestamp": "22:17:59",
+      "page": "Settings"
+    },
+    {
+      "description": "Scrolling down in the settings screen has revealed new sections and options related to video playback, thumbnails, scrolling preferences, and fullscreen media settings, while the previous sections related to color customization, general settings, and video autoplay have been scrolled out of view.",
+      "type": "OBSERVATION",
+      "timestamp": "22:18:05",
+      "page": "Settings"
+    },
+    {
+      "description": "Jade Green has successfully navigated to the settings screen but has not yet identified any option specifically related to excluding GIF images. Jade Green needs to continue exploring the settings screen to find options related to media types or filters, possibly by scrolling further or inspecting unexplored widgets.",
+      "type": "CRITIQUE",
+      "timestamp": "22:18:10",
+      "page": "Settings"
+    },
+    {
+      "description": "Scroll down on a scrollable area that has text \"Always open videos on a separate screen with new h[...], Allow controlling video volume and brightness with[...], THUMBNAILS[...and more]\"",
+      "type": "ACTION",
+      "timestamp": "22:18:16",
+      "page": "Settings"
+    },
+    {
+      "description": "Scrolling down in the settings screen revealed more options related to fullscreen media, deep zoomable images, and extended details, which were previously not visible.",
+      "type": "OBSERVATION",
+      "timestamp": "22:18:21",
+      "page": "Settings"
+    },
+    {
+      "description": "Scroll down on a scrollable area that has text \"Allow instantly changing media by clicking on scre[...], Allow controlling photo brightness with vertical g[...], Allow closing the fullscreen view with a down gest[...][...and more]\"",
+      "type": "ACTION",
+      "timestamp": "22:18:29",
+      "page": "Settings"
+    },
+    {
+      "description": "Scrolling down in the settings menu revealed additional options related to password protection, file operations, bottom actions, and the recycle bin, which were not visible on the previous screen.",
+      "type": "OBSERVATION",
+      "timestamp": "22:18:35",
+      "page": "Settings"
+    },
+    {
+      "description": "Scroll down on a scrollable area that has text \"Password protect the whole application, Password protect hidden item visibility, Password protect file deletion and moving[...and more]\"",
+      "type": "ACTION",
+      "timestamp": "22:18:44",
+      "page": "Settings"
+    },
+    {
+      "description": "The scroll action moved the view downwards, hiding the \"Password protect\" and \"FILE OPERATIONS\" sections, and revealing new sections related to \"RECYCLE BIN\" options and \"MIGRATING\" options, including buttons and checkboxes for managing the Recycle Bin and options for exporting or importing favorites and settings.",
+      "type": "OBSERVATION",
+      "timestamp": "22:18:50",
+      "page": "Settings"
+    },
+    {
+      "description": "Jade Green has been exploring the settings but has not yet found the option to hide GIF images. Jade Green needs to look for an option related to filtering media types or file formats, which might be found under the \"Filter media\" or a similar section in settings.",
+      "type": "CRITIQUE",
+      "timestamp": "22:18:54",
+      "page": "Settings"
+    },
+    {
+      "description": "Scroll up on a scrollable area that has text \"RECYCLE BIN, Move items into the Recycle Bin instead of deletin[...], Show the Recycle Bin at the folders screen[...and more]\"",
+      "type": "ACTION",
+      "timestamp": "22:19:00",
+      "page": "Settings"
+    },
+    {
+      "description": "Scrolling up on the scrollable area in the Settings screen revealed additional settings options related to zooming, extended details, security, file operations, and bottom actions, while the previously visible settings related to the Recycle Bin, cache, and favorites were scrolled out of view.",
+      "type": "OBSERVATION",
+      "timestamp": "22:19:07",
+      "page": "Settings"
+    },
+    {
+      "description": "Scroll up on a scrollable area that has text \"Allow 1:1 zooming in with two double taps, EXTENDED DETAILS, Show extended details over fullscreen media[...and more]\"",
+      "type": "ACTION",
+      "timestamp": "22:19:15",
+      "page": "Settings"
+    },
+    {
+      "description": "Scrolling up in the scrollable area has revealed the section titled \"FULLSCREEN MEDIA,\" which includes various settings related to media display, such as brightness and gesture controls, as well as sections for \"Rotate fullscreen media by\" and \"DEEP ZOOMABLE IMAGES,\" while the previously visible settings related to zooming, extended details, security, and file operations have disappeared from view.",
+      "type": "OBSERVATION",
+      "timestamp": "22:19:21",
+      "page": "Settings"
+    },
+    {
+      "description": "Scroll up on a scrollable area that has text \"FULLSCREEN MEDIA, Max brightness when viewing fullscreen media, Black background at fullscreen media[...and more]\"",
+      "type": "ACTION",
+      "timestamp": "22:19:29",
+      "page": "Settings"
+    },
+    {
+      "description": "Scrolling up on the scrollable area moved the view from the \"FULLSCREEN MEDIA\" section to the \"VIDEOS\" section, revealing settings related to video playback, thumbnails, and scrolling.",
+      "type": "OBSERVATION",
+      "timestamp": "22:19:35",
+      "page": "Settings"
+    },
+    {
+      "description": "Jade Green is exploring the settings but has not yet found an option related to hiding or not displaying GIF images. Jade Green needs to look for a setting option related to media types or filtering media, possibly under \"Filter media\" in the \"More options\" menu.",
+      "type": "CRITIQUE",
+      "timestamp": "22:19:40",
+      "page": "Settings"
+    },
+    {
+      "description": "Press \"BACK\" button to navigate back",
+      "type": "ACTION",
+      "timestamp": "22:19:44",
+      "page": "Settings"
+    },
+    {
+      "description": "The user navigated from the \"Settings\" screen back to the \"Main\" screen, where options such as search, camera, and folder content are available, along with a list of directories and their contents. (page changed from Settings to Main)",
+      "type": "OBSERVATION",
+      "timestamp": "22:19:49",
+      "page": "Main"
+    },
+    {
+      "description": "Touch on a button that has content_desc \"More options\"",
+      "type": "ACTION",
+      "timestamp": "22:19:58",
+      "page": "Main"
+    },
+    {
+      "description": "Touching the button with the content description \"More options\" opened a menu with several new buttons, including \"Sort by,\" \"Filter media,\" \"Change view type,\" \"Temporarily show hidden,\" \"Temporarily show excluded,\" \"Create new folder,\" \"Column count,\" \"Settings,\" and \"About.\"",
+      "type": "OBSERVATION",
+      "timestamp": "22:20:03",
+      "page": "Main"
+    }
+  ]
+}

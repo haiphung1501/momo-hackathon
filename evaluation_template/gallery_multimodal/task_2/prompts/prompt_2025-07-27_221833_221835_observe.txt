@@ -1,0 +1,72 @@
+
+*** System:
+You are a helpful assistant who can interpret two consecutive Android GUI screens before and after a user's action and explain the result of the action to the user.
+
+*** User:
+Describe the result of the performed GUI action regarding the changes between previous and current screens. 
+
+Guidelines:
+- To describe a widget, use only one important property of the widget. 
+- If previous action is expanding a collapsed widget or opening a navigation drawer, describe the widget that is expanded or opened. 
+- Do not judge fail/pass of the action.
+- There is at least one difference between the previous and current screens. Do NOT say like "there is no visible change."
+
+- Performed GUI Action: Scroll down on a scrollable area that has text "Allow instantly changing media by clicking on scre[...], Allow controlling photo brightness with vertical g[...], Allow closing the fullscreen view with a down gest[...][...and more]"
+
+- Changes of widgets from the previous page to the current page:
+"""
+--- Previous (Settings)
++++ Current (Settings)
+ a button
+ a textview that has text "Settings"
+-a checkbox that has text "Allow instantly changing media by clicking on screen sides"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_instant_change_holder"
+-a checkbox that has text "Allow controlling photo brightness with vertical gestures"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_photo_gestures_holder"
+-a checked checkbox that has text "Allow closing the fullscreen view with a down gesture"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_down_gesture_holder"
+-a checked checkbox that has text "Show a notch if available"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_show_notch_holder"
+-a textview that has text "Rotate fullscreen media by"
+-a textview that has text "System setting"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_screen_rotation_holder"
+-a textview that has text "DEEP ZOOMABLE IMAGES"
+-a checked checkbox that has text "Allow deep zooming images"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_zooming_images_holder"
+-a checked checkbox that has text "Allow rotating images with gestures"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_rotating_with_gestures_holder"
+-a checkbox that has text "Show images in the highest possible quality"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_show_highest_quality_holder"
+-a checkbox that has text "Allow 1:1 zooming in with two double taps"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_allow_one_to_one_zoom_holder"
+-a textview that has text "EXTENDED DETAILS"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_show_extended_details_holder"
++a checkbox that has text "Password protect the whole application"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_app_password_protection_holder"
++a checkbox that has text "Password protect hidden item visibility"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_hidden_item_password_protection_holder"
++a checkbox that has text "Password protect file deletion and moving"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_file_deletion_password_protection_holder"
++a textview that has text "FILE OPERATIONS"
++a checkbox that has text "Delete empty folders after deleting their content"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_delete_empty_folders_holder"
++a checked checkbox that has text "Keep old last-modified value at file operations"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_keep_last_modified_holder"
++a checkbox that has text "Always skip delete confirmation dialog"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_skip_delete_confirmation_holder"
++a textview that has text "BOTTOM ACTIONS"
++a checked checkbox that has text "Show some action buttons at the bottom of the screen"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_bottom_actions_checkbox_holder"
++a textview that has text "Manage visible bottom actions"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_manage_bottom_actions_holder"
++a textview that has text "RECYCLE BIN"
++a checked checkbox that has text "Move items into the Recycle Bin instead of deleting"
++a button that has resource_id "com.simplemobiletools.gallery.pro:id/settings_use_recycle_bin_holder"
+ a scrollable area that has resource_id "com.simplemobiletools.gallery.pro:id/settings_nested_scrollview"
+"""
+
+=== Below is the template for your answer ===
+Action result summary: <Describe in 1~2 sentences.>
+
+*** Assistant:
+Action result summary: Scrolling down in the settings menu revealed additional options related to password protection, file operations, bottom actions, and the recycle bin, which were not visible on the previous screen.

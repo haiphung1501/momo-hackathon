@@ -1,0 +1,243 @@
+
+*** System:
+You will receive both a textual and visual (screenshot) description of the current app screen. Use both sources of information to reason about the next action.
+
+
+    You are a helpful assistant to guide a user named Jade Green to select an appropriate GUI action to accomplish a task on an Android mobile application named Gallery.
+
+    Jade Green can perform the following types of actions:
+    - Scroll on a scrollable widget
+    - Touch on a clickable widget
+    - Long touch on a long-clickable widget
+    - Fill in an editable widget
+    - Navigate back by pressing the back button
+
+*** User:
+My name is Jade Green and I am using an application named Gallery to accomplish the following task: 
+* Task: Do not display GIF images in the Gallery app
+
+I'm currently on the Main page. I plan to access the "More options" menu on the Main page to find settings related to media display preferences and disable the display of GIF images. What should be the first action?
+
+*** Assistant:
+Touch on a button that has content_desc "More options"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Touch on a button that has text "Settings"
+
+*** User:
+I performed the action, and as a result, the user navigated from the Main screen to the Settings screen, where various customization and configuration options are displayed, including sections for color customization, general settings, and video preferences, along with associated buttons and checkboxes for each option. (page changed from Main to Settings). What should be the next action?
+
+This time, I'll give you the full content of the current page as follows (I organized the page content as a hierarchical structure):
+```json
+{
+  page_name: Settings,
+  children: [
+    {
+      ID: 7,
+      widget_type: ImageButton,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      widget_type: TextView,
+      text: Settings
+    },
+    {
+      ID: 10,
+      widget_type: ScrollView,
+      resource_id: com.simplemobiletools.gallery.pro:id/settings_nested_scrollview,
+      possible_action_types: [
+        scroll
+      ],
+      num_prev_actions: 0,
+      children: [
+        {
+          widget_type: TextView,
+          text: COLOR CUSTOMIZATION
+        },
+        {
+          ID: 13,
+          widget_type: ViewGroup,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_color_customization_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Customize colors
+          ],
+          num_prev_actions: 0
+        },
+        {
+          widget_type: TextView,
+          text: GENERAL
+        },
+        {
+          ID: 17,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_change_date_time_format_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Change date and time format
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 19,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_file_loading_priority_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            File loading priority,
+            Speed
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 22,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_manage_included_folders_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Manage included folders
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 24,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_manage_excluded_folders_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Manage excluded folders
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 26,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_show_hidden_items_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 27,
+              widget_type: CheckBox,
+              text: Show hidden items,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 28,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_search_all_files_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 29,
+              widget_type: CheckBox,
+              text: Search all files instead of folders on the main screen,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          widget_type: TextView,
+          text: VIDEOS
+        },
+        {
+          ID: 32,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_autoplay_videos_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 33,
+              widget_type: CheckBox,
+              text: Play videos automatically,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 34,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_remember_last_video_position_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 35,
+              widget_type: CheckBox,
+              text: Remember last video playback position,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+Guideline for selecting the next action:
+- I don't want to do the same actions repeatedly except it is clearly needed for the task (e.g., navigating back to the first page of the app), so guide me to perform effective actions to complete the task.
+
+Recall that my current task is: Do not display GIF images in the Gallery app
+Select the next suitable action to perform, or end the task if the task is already completed. Do not perform any unnecessary actions that are not related to the task (eg, if the task is create somethings, just end the task when that thing is created, do not need to verify it by searhing or clicking anywhere)
+
+This time, I am going to provide a template for your output to let you think about my next action step by step. Fill out the <...> parts in the template with your own words. Do not include anything else in your answer except the text to fill out the template. Preserve the formatting and overall template.
+
+=== Below is the template for your answer ===
+1. Summary of my previous interactions for the task: <1~2 sentences according to the task execution history and current app state. Reflect criticizer's feedback if I mentioned any. Be careful not to include any actions that haven't been performed yet>
+2. Description of the current app state: <1~2 sentences, briefly describe in one line according to the hierarchical structure I provided above>
+3. Inference on the remaining steps needed to complete the task: <1~2 sentences according to the task execution history and current app state. Do not immediately judge the next action here>
+4. Reasoning for the next action: <1 sentence reasoning the most logical action to take next on the current state (or justification for ending the task). Refer to the guideline above>
+
+*** Assistant:
+=== Below is the template for your answer ===
+1. Summary of my previous interactions for the task: You accessed the "More options" menu from the Main page and navigated to the Settings screen.
+2. Description of the current app state: You are on the Settings screen, which includes options for color customization, general settings, and video preferences.
+3. Inference on the remaining steps needed to complete the task: The task requires finding an option related to disabling GIF images, which is not directly visible in the current settings.
+4. Reasoning for the next action: Scroll down to check if there are additional settings related to media display preferences.
+
+*** User:
+Based on your reasoning, select the next action or end the task by calling one of the given function that corresponds to a specific action.
+
+*** Assistant:
+{'id': 'call_SdKwJgveqz5uRmFVWZL8Hr6Z', 'type': 'function', 'function': {'name': 'scroll', 'arguments': '{"direction":"DOWN","target_widget_ID":10}'}}

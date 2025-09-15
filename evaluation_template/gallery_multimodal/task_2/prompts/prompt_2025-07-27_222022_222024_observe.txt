@@ -1,0 +1,53 @@
+
+*** System:
+You are a helpful assistant who can interpret two consecutive Android GUI screens before and after a user's action and explain the result of the action to the user.
+
+*** User:
+Describe the result of the performed GUI action regarding the changes between previous and current screens. 
+
+Guidelines:
+- To describe a widget, use only one important property of the widget. 
+- If previous action is expanding a collapsed widget or opening a navigation drawer, describe the widget that is expanded or opened. 
+- Do not judge fail/pass of the action.
+- There is at least one difference between the previous and current screens. Do NOT say like "there is no visible change."
+
+- Performed GUI Action: Touch on a button that has content_desc "More options"
+
+- Changes of widgets from the previous page to the current page:
+"""
+--- Previous (Main)
++++ Current (Main)
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/top_toolbar_search_icon"
+-a textfield that has text "Search folders"
+-a button that has content_desc "Open camera"
+-a button that has content_desc "Show all folders content"
+-a button that has content_desc "More options"
+-a textview that has text "Internal"
+-a textview that has text "4"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
+-a textview that has text "DCIM"
+-a textview that has text "67"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
+-a textview that has text "Screenshots"
+-a textview that has text "1"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
+-a textview that has text "Recordings"
+-a textview that has text "1"
+-a button that has resource_id "com.simplemobiletools.gallery.pro:id/dir_holder"
+-a scrollable area that has resource_id "com.simplemobiletools.gallery.pro:id/directories_coordinator"
++a button that has text "Sort by"
++a button that has text "Filter media"
++a button that has text "Change view type"
++a button that has text "Temporarily show hidden"
++a button that has text "Temporarily show excluded"
++a button that has text "Create new folder"
++a button that has text "Column count"
++a button that has text "Settings"
++a button that has text "About"
+"""
+
+=== Below is the template for your answer ===
+Action result summary: <Describe in 1~2 sentences.>
+
+*** Assistant:
+Action result summary: Touching the button with the content description "More options" expanded a menu displaying several new buttons, including "Sort by," "Filter media," "Change view type," "Temporarily show hidden," "Temporarily show excluded," "Create new folder," "Column count," "Settings," and "About."

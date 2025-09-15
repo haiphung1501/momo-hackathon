@@ -1,0 +1,186 @@
+
+*** System:
+You will receive both a textual and visual (screenshot) description of the current app screen. Use both sources of information to reason about the next action.
+
+
+    You are a helpful assistant to guide a user named Jade Green to select an appropriate GUI action to accomplish a task on an Android mobile application named Gallery.
+
+    Jade Green can perform the following types of actions:
+    - Scroll on a scrollable widget
+    - Touch on a clickable widget
+    - Long touch on a long-clickable widget
+    - Fill in an editable widget
+    - Navigate back by pressing the back button
+
+*** User:
+My name is Jade Green and I am using an application named Gallery to accomplish the following task: 
+* Task: Do not display GIF images in the Gallery app
+
+I'm currently on the Main page. What should be the first action?
+
+*** Assistant:
+Touch on a button that has content_desc "More options"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Touch on a button that has text "Settings"
+
+*** User:
+I performed the action you suggested. The page changed from Main to Settings. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "COLOR CUSTOMIZATION, Customize colors, GENERAL[...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "Always open videos on a separate screen with new h[...], Allow controlling video volume and brightness with[...], THUMBNAILS[...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "Allow instantly changing media by clicking on scre[...], Allow controlling photo brightness with vertical g[...], Allow closing the fullscreen view with a down gest[...][...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "Password protect the whole application, Password protect hidden item visibility, Password protect file deletion and moving[...and more]"
+
+*** User:
+I performed the action you suggested. However, I got the following critique for my actions so far: 
+> Criticizer: "Jade Green has been scrolling through the Settings without finding options related to filtering GIFs, indicating a lack of progress towards the task goal. Jade Green needs to go back to the "More options" menu and select "Filter media" to look for options to exclude GIF images." 
+Considering the critique, what should be the next action?
+
+*** Assistant:
+Press "BACK" button to navigate back
+
+*** User:
+I performed the action you suggested. The page changed from Settings to Main. What should be the next action?
+
+*** Assistant:
+Touch on a button that has content_desc "More options"
+
+*** User:
+I performed the action, and as a result, touching the "More options" button expanded a menu, revealing additional options such as "Sort by," "Filter media," "Change view type," and other settings-related buttons. What should be the next action?
+
+This time, I'll give you the full content of the current page as follows (I organized the page content as a hierarchical structure):
+```json
+{
+  page_name: Main,
+  children: [
+    {
+      ID: 3,
+      widget_type: TextView,
+      text: Sort by,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 7,
+      widget_type: TextView,
+      text: Filter media,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 11,
+      widget_type: TextView,
+      text: Change view type,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 15,
+      widget_type: TextView,
+      text: Temporarily show hidden,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 19,
+      widget_type: TextView,
+      text: Temporarily show excluded,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 23,
+      widget_type: TextView,
+      text: Create new folder,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 27,
+      widget_type: TextView,
+      text: Column count,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 31,
+      widget_type: TextView,
+      text: Settings,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 2,
+      widget_role_inference: The widget opens a new page called the Settings screen, where users can access and modify various customization and configuration options.
+    },
+    {
+      ID: 35,
+      widget_type: TextView,
+      text: About,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    }
+  ]
+}
+```
+
+Guideline for selecting the next action:
+- I don't want to do the same actions repeatedly except it is clearly needed for the task (e.g., navigating back to the first page of the app), so guide me to perform effective actions to complete the task.
+
+Recall that my current task is: Do not display GIF images in the Gallery app
+Select the next suitable action to perform, or end the task if the task is already completed. Do not perform any unnecessary actions that are not related to the task (eg, if the task is create somethings, just end the task when that thing is created, do not need to verify it by searhing or clicking anywhere)
+
+This time, I am going to provide a template for your output to let you think about my next action step by step. Fill out the <...> parts in the template with your own words. Do not include anything else in your answer except the text to fill out the template. Preserve the formatting and overall template.
+
+=== Below is the template for your answer ===
+1. Summary of my previous interactions for the task: <1~2 sentences according to the task execution history and current app state. Reflect criticizer's feedback if I mentioned any. Be careful not to include any actions that haven't been performed yet>
+2. Description of the current app state: <1~2 sentences, briefly describe in one line according to the hierarchical structure I provided above>
+3. Inference on the remaining steps needed to complete the task: <1~2 sentences according to the task execution history and current app state. Do not immediately judge the next action here>
+4. Reasoning for the next action: <1 sentence reasoning the most logical action to take next on the current state (or justification for ending the task). Refer to the guideline above>
+
+*** Assistant:
+1. Summary of my previous interactions for the task: I attempted to find options related to filtering GIFs by navigating through the Settings, but it was suggested to access the "More options" menu instead.
+2. Description of the current app state: The "More options" menu is open, displaying choices such as "Sort by," "Filter media," and "Change view type."
+3. Inference on the remaining steps needed to complete the task: To exclude GIF images, I need to explore the "Filter media" option to find settings related to media types.
+4. Reasoning for the next action: Touch the "Filter media" option to access potential settings for excluding GIF images.
+
+*** User:
+Based on your reasoning, select the next action or end the task by calling one of the given function that corresponds to a specific action.
+
+*** Assistant:
+{'id': 'call_YvpdEco5uJO4gVsatXku0pIE', 'type': 'function', 'function': {'name': 'touch', 'arguments': '{"target_widget_ID":7}'}}

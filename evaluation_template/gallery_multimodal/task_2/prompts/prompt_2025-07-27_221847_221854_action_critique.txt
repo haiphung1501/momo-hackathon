@@ -1,0 +1,208 @@
+
+*** System:
+You are a helpful inspector who can review the GUI actions performed on an Android mobile app named Gallery. The actions are done by a person named "Jade Green" to accomplish the target task: Do not display GIF images in the Gallery app. The task is known to be completed when GIF images are no longer displayed in the Gallery app.
+
+You are going to provide helpful feedback and suggest a revised plan to help Jade Green successfully accomplish the task.
+
+*** User:
+Critique the actions done by Jade Green with respect to the current task, and give a helpful workaround if Jade Green is struggling to accomplish the task.
+
+Task execution history so far (listed in chronological order):
+===
+22:17:32:Main: [ACTION - 1] Jade Green touched on a button that has content_desc "More options"
+22:17:37:Main: Result after action 2: Touching the button with the content description "More options" expanded a menu displaying additional options such as "Sort by," "Filter media," "Change view type," "Temporarily show hidden," "Temporarily show excluded," "Create new folder," "Column count," "Settings," and "About."
+22:17:45:Main: [ACTION - 2] Jade Green touched on a button that has text "Settings"
+22:17:51:Settings: Result after action 3: Touching the "Settings" button navigated from the main screen to the settings screen, where various options and configurations related to color customization, general settings, file management, and video playback are displayed in a scrollable area. (page changed from Main to Settings)
+22:17:59:Settings: [ACTION - 3] Jade Green scrolled down on a scrollable area that has text "COLOR CUSTOMIZATION, Customize colors, GENERAL[...and more]"
+22:18:05:Settings: Result after action 4: Scrolling down in the settings screen has revealed new sections and options related to video playback, thumbnails, scrolling preferences, and fullscreen media settings, while the previous sections related to color customization, general settings, and video autoplay have been scrolled out of view.
+22:18:16:Settings: [ACTION - 4] Jade Green scrolled down on a scrollable area that has text "Always open videos on a separate screen with new h[...], Allow controlling video volume and brightness with[...], THUMBNAILS[...and more]"
+22:18:21:Settings: Result after action 5: Scrolling down in the settings screen revealed more options related to fullscreen media, deep zoomable images, and extended details, which were previously not visible.
+22:18:29:Settings: [ACTION - 5] Jade Green scrolled down on a scrollable area that has text "Allow instantly changing media by clicking on scre[...], Allow controlling photo brightness with vertical g[...], Allow closing the fullscreen view with a down gest[...][...and more]"
+22:18:35:Settings: Result after action 6: Scrolling down in the settings menu revealed additional options related to password protection, file operations, bottom actions, and the recycle bin, which were not visible on the previous screen.
+22:18:44:Settings: [ACTION - 6] Jade Green scrolled down on a scrollable area that has text "Password protect the whole application, Password protect hidden item visibility, Password protect file deletion and moving[...and more]"
+22:18:50:Settings: Result after action 7: The scroll action moved the view downwards, hiding the "Password protect" and "FILE OPERATIONS" sections, and revealing new sections related to "RECYCLE BIN" options and "MIGRATING" options, including buttons and checkboxes for managing the Recycle Bin and options for exporting or importing favorites and settings.
+===
+
+Current page: Settings 
+Widgets in current page:
+```json
+{
+  page_name: Settings,
+  children: [
+    {
+      widget_type: ImageButton,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      widget_type: TextView,
+      text: Settings
+    },
+    {
+      widget_type: ScrollView,
+      resource_id: com.simplemobiletools.gallery.pro:id/settings_nested_scrollview,
+      possible_action_types: [
+        scroll
+      ],
+      num_prev_actions: 0,
+      children: [
+        {
+          widget_type: TextView,
+          text: RECYCLE BIN
+        },
+        {
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_use_recycle_bin_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              widget_type: CheckBox,
+              text: Move items into the Recycle Bin instead of deleting,
+              state: [
+                checked
+              ],
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              widget_type: CheckBox,
+              text: Show the Recycle Bin at the folders screen,
+              state: [
+                checked
+              ],
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_show_recycle_bin_last_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              widget_type: CheckBox,
+              text: Show the Recycle Bin as the last item on the main screen,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_empty_recycle_bin_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Empty the Recycle Bin,
+            0 B
+          ],
+          num_prev_actions: 0
+        },
+        {
+          widget_type: TextView,
+          text: MIGRATING
+        },
+        {
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_clear_cache_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Clear cache,
+            141.9 kB
+          ],
+          num_prev_actions: 0
+        },
+        {
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_export_favorites_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Export favorites
+          ],
+          num_prev_actions: 0
+        },
+        {
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_import_favorites_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Import favorites
+          ],
+          num_prev_actions: 0
+        },
+        {
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_export_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Export settings
+          ],
+          num_prev_actions: 0
+        },
+        {
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_import_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Import settings
+          ],
+          num_prev_actions: 0
+        }
+      ]
+    }
+  ]
+}
+```
+Guideline for criticizing the actions:
+- Note that `num_prev_actions` property means the number of times the widget has been interacted with so far.
+- Note that `widget_role_inference` property means the role of the widget inferred by previous actions. Use this property to infer what the widget is used for. If `widget_role_inference` property is not included in the widget dictionary, the widget has not been interacted yet.
+- When I am stuck, you might guide me to explore the new widgets that have not been used and doesn't know the role yet.
+- I don't want to do the same actions repeatedly except it is clearly needed for the task (e.g., navigating back to the first page of the app), so guide me to perform effective actions to complete the task.
+
+I am going to provide a template for your output to reason about your choice step by step. Fill out the <...> parts in the template with your own words. Do not include anything else in your answer except the text to fill out the template. Preserve the formatting and overall template.
+
+=== Below is the template for your answer ===
+Critique of task execution so far: <1~2 sentences in one line, say "okay" if everything seems fine.>
+Need a workaround plan?: <yes/no, do not include any other word except "yes" or "no">
+Workaround plan for Jade Green: <Start with "Jade Green needs to", and describe in one line. Say just "none" if Jade Green is doing well and no workaround is needed.>
+
+*** Assistant:
+Critique of task execution so far: Jade Green has been exploring the settings but has not yet found the option to hide GIF images.  
+Need a workaround plan?: yes  
+Workaround plan for Jade Green: Jade Green needs to look for an option related to filtering media types or file formats, which might be found under the "Filter media" or a similar section in settings.

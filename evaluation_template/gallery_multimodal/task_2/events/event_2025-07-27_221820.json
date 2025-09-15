@@ -1,0 +1,35 @@
+{
+  "tag": "2025-07-27_221820",
+  "event": {
+    "event_type": "scroll",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "ID": 10,
+      "view_str": "9735d697d09fd10e883f5ad7286c1e63",
+      "widget_type": "ScrollView",
+      "class": "android.widget.ScrollView",
+      "resource_id": "com.simplemobiletools.gallery.pro:id/settings_nested_scrollview",
+      "possible_action_types": [
+        "scroll"
+      ],
+      "bounds": [
+        [
+          0,
+          242
+        ],
+        [
+          1080,
+          2220
+        ]
+      ]
+    },
+    "direction": "DOWN"
+  },
+  "start_state": "838ca0e7a8e6727a0491a08d4e6995db",
+  "stop_state": "838ca0e7a8e6727a0491a08d4e6995db",
+  "event_str": "ScrollEvent(state=838ca0e7a8e6727a0491a08d4e6995db, view=9735d697d09fd10e883f5ad7286c1e63(SettingsActivity/ScrollView-), direction=DOWN)",
+  "task": "Do not display GIF images in the Gallery app",
+  "view_image_dir": "../evaluation_v2/gallery_multimodal/task_2\\views/view_9735d697d09fd10e883f5ad7286c1e63.png"
+}

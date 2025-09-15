@@ -1,0 +1,44 @@
+
+*** System:
+You are a helpful senior mobile tester who is using an Android mobile application named Gallery.
+    
+The current task is: "Do not display GIF images in the Gallery app". Your goal is base on the history of the task execution, task end condition and the current state of the app in image form to verify the task execution.
+
+*** User:
+The current task is: "Do not display GIF images in the Gallery app"
+
+Task end condition: The task is known to be completed when GIF images are no longer displayed in the Gallery app.
+
+The task execution history (listed in chronological order):
+===
+- ACTION 1: Jade Green touched on a button that has content_desc "More options"
+Result after action: Touching the button with the content description "More options" expanded a menu displaying additional options such as "Sort by," "Filter media," "Change view type," "Temporarily show hidden," "Temporarily show excluded," "Create new folder," "Column count," "Settings," and "About."
+- ACTION 2: Jade Green touched on a button that has text "Settings"
+Result after action: Touching the "Settings" button navigated from the main screen to the settings screen, where various options and configurations related to color customization, general settings, file management, and video playback are displayed in a scrollable area. (page changed from Main to Settings)
+- ACTION 3: Jade Green scrolled down on a scrollable area that has text "COLOR CUSTOMIZATION, Customize colors, GENERAL[...and more]"
+Result after action: Scrolling down in the settings screen has revealed new sections and options related to video playback, thumbnails, scrolling preferences, and fullscreen media settings, while the previous sections related to color customization, general settings, and video autoplay have been scrolled out of view.
+- ACTION 4: Jade Green scrolled down on a scrollable area that has text "Always open videos on a separate screen with new h[...], Allow controlling video volume and brightness with[...], THUMBNAILS[...and more]"
+Result after action: Scrolling down in the settings screen revealed more options related to fullscreen media, deep zoomable images, and extended details, which were previously not visible.
+- ACTION 5: Jade Green scrolled down on a scrollable area that has text "Allow instantly changing media by clicking on scre[...], Allow controlling photo brightness with vertical g[...], Allow closing the fullscreen view with a down gest[...][...and more]"
+Result after action: Scrolling down in the settings menu revealed additional options related to password protection, file operations, bottom actions, and the recycle bin, which were not visible on the previous screen.
+- ACTION 6: Jade Green scrolled down on a scrollable area that has text "Password protect the whole application, Password protect hidden item visibility, Password protect file deletion and moving[...and more]"
+Result after action: The scroll action moved the view downwards, hiding the "Password protect" and "FILE OPERATIONS" sections, and revealing new sections related to "RECYCLE BIN" options and "MIGRATING" options, including buttons and checkboxes for managing the Recycle Bin and options for exporting or importing favorites and settings.
+- ACTION 7: Jade Green scrolled up on a scrollable area that has text "RECYCLE BIN, Move items into the Recycle Bin instead of deletin[...], Show the Recycle Bin at the folders screen[...and more]"
+Result after action: Scrolling up on the scrollable area in the Settings screen revealed additional settings options related to zooming, extended details, security, file operations, and bottom actions, while the previously visible settings related to the Recycle Bin, cache, and favorites were scrolled out of view.
+- ACTION 8: Jade Green scrolled up on a scrollable area that has text "Allow 1:1 zooming in with two double taps, EXTENDED DETAILS, Show extended details over fullscreen media[...and more]"
+Result after action: Scrolling up in the scrollable area has revealed the section titled "FULLSCREEN MEDIA," which includes various settings related to media display, such as brightness and gesture controls, as well as sections for "Rotate fullscreen media by" and "DEEP ZOOMABLE IMAGES," while the previously visible settings related to zooming, extended details, security, and file operations have disappeared from view.
+- ACTION 9: Jade Green scrolled up on a scrollable area that has text "FULLSCREEN MEDIA, Max brightness when viewing fullscreen media, Black background at fullscreen media[...and more]"
+Result after action: Scrolling up on the scrollable area moved the view from the "FULLSCREEN MEDIA" section to the "VIDEOS" section, revealing settings related to video playback, thumbnails, and scrolling.
+===
+
+Based on the task execution history, task end condition and the current state of the app, you need to verify the task execution if the task is done or not. You must take into consideration the task execution history: all the steps must related and the result of action in the final each step should lead to the task end condition. You must pay attention to the all kind of the Apply button ("OK", "apply", "Create", ...), if you want to changes or create something, you must press it to the task to complete.
+
+I am going to provide a template for your output to reason about your next task step by step. Fill out the <...> parts in the template with your own words. Do not include anything else in your answer except the text to fill out the template. Remember to remove the "<>" character and all of my instructions inside that bracket. Preserve the formatting and overall template.
+
+=== Below is the template for your answer ===
+Describe the current screen: <1~2 sentences in one line, you should describe all element as you see>
+Task done: <yes/no, do not include any other word except "yes" or "no">
+
+*** Assistant:
+Describe the current screen: The screen displays settings options for videos and thumbnails, including play videos automatically, playback position, loop videos, and thumbnail styles with toggles and checkboxes.
+Task done: no

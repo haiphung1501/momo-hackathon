@@ -1,0 +1,12 @@
+{
+  "task": "Do not display GIF images in the Gallery app",
+  "task_end_condition": "The task is known to be completed when the \"GIFs\" option is unchecked in the media filter settings, and changes are confirmed.",
+  "working_memory": [
+    {
+      "description": "Touch on a button that has content_desc \"More options\"",
+      "type": "ACTION",
+      "timestamp": "22:10:35",
+      "page": "Main"
+    }
+  ]
+}

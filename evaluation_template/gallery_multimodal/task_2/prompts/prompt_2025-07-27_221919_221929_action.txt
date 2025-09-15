@@ -1,0 +1,340 @@
+
+*** System:
+You will receive both a textual and visual (screenshot) description of the current app screen. Use both sources of information to reason about the next action.
+
+
+    You are a helpful assistant to guide a user named Jade Green to select an appropriate GUI action to accomplish a task on an Android mobile application named Gallery.
+
+    Jade Green can perform the following types of actions:
+    - Scroll on a scrollable widget
+    - Touch on a clickable widget
+    - Long touch on a long-clickable widget
+    - Fill in an editable widget
+    - Navigate back by pressing the back button
+
+*** User:
+My name is Jade Green and I am using an application named Gallery to accomplish the following task: 
+* Task: Do not display GIF images in the Gallery app
+
+I'm currently on the Main page. What should be the first action?
+
+*** Assistant:
+Touch on a button that has content_desc "More options"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Touch on a button that has text "Settings"
+
+*** User:
+I performed the action you suggested. The page changed from Main to Settings. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "COLOR CUSTOMIZATION, Customize colors, GENERAL[...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "Always open videos on a separate screen with new h[...], Allow controlling video volume and brightness with[...], THUMBNAILS[...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "Allow instantly changing media by clicking on scre[...], Allow controlling photo brightness with vertical g[...], Allow closing the fullscreen view with a down gest[...][...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll down on a scrollable area that has text "Password protect the whole application, Password protect hidden item visibility, Password protect file deletion and moving[...and more]"
+
+*** User:
+I performed the action you suggested. However, I got the following critique for my actions so far: 
+> Criticizer: "Jade Green has been exploring the settings but has not yet found the option to hide GIF images. Jade Green needs to look for an option related to filtering media types or file formats, which might be found under the "Filter media" or a similar section in settings." 
+Considering the critique, what should be the next action?
+
+*** Assistant:
+Scroll up on a scrollable area that has text "RECYCLE BIN, Move items into the Recycle Bin instead of deletin[...], Show the Recycle Bin at the folders screen[...and more]"
+
+*** User:
+I performed the action you suggested. What should be the next action?
+
+*** Assistant:
+Scroll up on a scrollable area that has text "Allow 1:1 zooming in with two double taps, EXTENDED DETAILS, Show extended details over fullscreen media[...and more]"
+
+*** User:
+I performed the action, and as a result, scrolling up in the scrollable area has revealed the section titled "FULLSCREEN MEDIA," which includes various settings related to media display, such as brightness and gesture controls, as well as sections for "Rotate fullscreen media by" and "DEEP ZOOMABLE IMAGES," while the previously visible settings related to zooming, extended details, security, and file operations have disappeared from view. What should be the next action?
+
+This time, I'll give you the full content of the current page as follows (I organized the page content as a hierarchical structure):
+```json
+{
+  page_name: Settings,
+  children: [
+    {
+      ID: 7,
+      widget_type: ImageButton,
+      possible_action_types: [
+        touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      widget_type: TextView,
+      text: Settings
+    },
+    {
+      ID: 10,
+      widget_type: ScrollView,
+      resource_id: com.simplemobiletools.gallery.pro:id/settings_nested_scrollview,
+      possible_action_types: [
+        scroll
+      ],
+      num_prev_actions: 0,
+      children: [
+        {
+          widget_type: TextView,
+          text: FULLSCREEN MEDIA
+        },
+        {
+          ID: 59,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_max_brightness_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 60,
+              widget_type: CheckBox,
+              text: Max brightness when viewing fullscreen media,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 61,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_black_background_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 62,
+              widget_type: CheckBox,
+              text: Black background at fullscreen media,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 63,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_hide_system_ui_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 64,
+              widget_type: CheckBox,
+              text: Automatically hide system UI at fullscreen media,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 65,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_allow_instant_change_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 66,
+              widget_type: CheckBox,
+              text: Allow instantly changing media by clicking on screen sides,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 67,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_allow_photo_gestures_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 68,
+              widget_type: CheckBox,
+              text: Allow controlling photo brightness with vertical gestures,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 69,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_allow_down_gesture_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 70,
+              widget_type: CheckBox,
+              text: Allow closing the fullscreen view with a down gesture,
+              state: [
+                checked
+              ],
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 71,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_show_notch_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 72,
+              widget_type: CheckBox,
+              text: Show a notch if available,
+              state: [
+                checked
+              ],
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 73,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_screen_rotation_holder,
+          possible_action_types: [
+            touch
+          ],
+          text: [
+            Rotate fullscreen media by,
+            System setting
+          ],
+          num_prev_actions: 0
+        },
+        {
+          widget_type: TextView,
+          text: DEEP ZOOMABLE IMAGES
+        },
+        {
+          ID: 78,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_allow_zooming_images_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 79,
+              widget_type: CheckBox,
+              text: Allow deep zooming images,
+              state: [
+                checked
+              ],
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        },
+        {
+          ID: 80,
+          widget_type: RelativeLayout,
+          resource_id: com.simplemobiletools.gallery.pro:id/settings_allow_rotating_with_gestures_holder,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 81,
+              widget_type: CheckBox,
+              text: Allow rotating images with gestures,
+              state: [
+                checked
+              ],
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+Guideline for selecting the next action:
+- I don't want to do the same actions repeatedly except it is clearly needed for the task (e.g., navigating back to the first page of the app), so guide me to perform effective actions to complete the task.
+
+Recall that my current task is: Do not display GIF images in the Gallery app
+Select the next suitable action to perform, or end the task if the task is already completed. Do not perform any unnecessary actions that are not related to the task (eg, if the task is create somethings, just end the task when that thing is created, do not need to verify it by searhing or clicking anywhere)
+
+This time, I am going to provide a template for your output to let you think about my next action step by step. Fill out the <...> parts in the template with your own words. Do not include anything else in your answer except the text to fill out the template. Preserve the formatting and overall template.
+
+=== Below is the template for your answer ===
+1. Summary of my previous interactions for the task: <1~2 sentences according to the task execution history and current app state. Reflect criticizer's feedback if I mentioned any. Be careful not to include any actions that haven't been performed yet>
+2. Description of the current app state: <1~2 sentences, briefly describe in one line according to the hierarchical structure I provided above>
+3. Inference on the remaining steps needed to complete the task: <1~2 sentences according to the task execution history and current app state. Do not immediately judge the next action here>
+4. Reasoning for the next action: <1 sentence reasoning the most logical action to take next on the current state (or justification for ending the task). Refer to the guideline above>
+
+*** Assistant:
+1. Summary of my previous interactions for the task: I have navigated through the settings but haven't yet found an option to hide GIF images. The criticizer suggested looking for options related to filtering media types.
+2. Description of the current app state: The settings page is focused on fullscreen media and deep zoomable images, with options related to brightness, gestures, and rotation.
+3. Inference on the remaining steps needed to complete the task: I need to find a section in the settings related to media types or file formats to control the display of GIF images.
+4. Reasoning for the next action: Scroll up to continue searching for a section related to filtering media types or file formats.
+
+*** User:
+Based on your reasoning, select the next action or end the task by calling one of the given function that corresponds to a specific action.
+
+*** Assistant:
+{'id': 'call_4Gc51iQNMdncPJKEXEyuTPdP', 'type': 'function', 'function': {'name': 'scroll', 'arguments': '{"direction":"UP","target_widget_ID":10}'}}

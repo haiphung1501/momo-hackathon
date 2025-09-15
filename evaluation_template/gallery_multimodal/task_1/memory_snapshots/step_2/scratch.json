@@ -1,0 +1,18 @@
+{
+  "task": "Do not display GIF images in the Gallery app",
+  "task_end_condition": "The task is known to be completed when GIF images are no longer displayed in the Gallery app.",
+  "working_memory": [
+    {
+      "description": "Touch on a button that has content_desc \"More options\"",
+      "type": "ACTION",
+      "timestamp": "22:13:50",
+      "page": "Main"
+    },
+    {
+      "description": "Touching the \"More options\" button expanded a menu that includes various options such as \"Sort by,\" \"Filter media,\" \"Change view type,\" \"Temporarily show hidden,\" \"Temporarily show excluded,\" \"Create new folder,\" \"Column count,\" \"Settings,\" and \"About,\" replacing the view of the previous screen.",
+      "type": "OBSERVATION",
+      "timestamp": "22:13:55",
+      "page": "Main"
+    }
+  ]
+}
